@@ -27,3 +27,9 @@
 - 公開網站唔顯示角色真名／真實身份別名，只用遊戲公開顯示名（例如灰姑娘只寫「灰姑娘」）。
 - 之後新角色都跟呢條規則：有得唔顯示真名就唔顯示。
 - `build_data.py` 內置 spoiler guard，重建 `data.json` 時會自動剝走已知真名別名；每日同步更新 data.json 前亦要跟呢條規則檢查。
+
+## Pickup 背景圖
+- 網站背景係當前限時劇目 UP 角色嘅大圖，加深色漸層遮罩保持文字清晰；頁首會顯示「當前 UP」。
+- 背景由 `data.json` 嘅 `pickupSchedule` 驅動，瀏覽器按日期自動揀：灰姑娘（至 2027-01-04 11:59 +08:00）→ 紅薔薇（2027-01-04 12:00 起），唔使人手改。
+- 背景圖放 `assets/bg-<slug>.webp`（現有 `bg-cinderella.webp`、`bg-red-rose.webp`，官方宣傳圖，©Elementa）。發布時要連新背景圖一齊上載 `assets/`。
+- 加下一個池：1) 放新大圖入 `assets/bg-<slug>.webp`（橫圖最好，唔好有劇透真名文字）；2) 喺 `build_data.py` 嘅 `pickup_schedule` 同 `data.json` 嘅 `pickupSchedule` 各加一條（slug、公開顯示名、bg、starts/ends +08:00）；3) 將上一條嘅 `ends` 改做新池開始前一刻。每日同步重建 data.json 時必須保留 `pickupSchedule`，唔好整甩。

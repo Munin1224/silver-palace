@@ -3,8 +3,14 @@
 <title>白銀之城角色行裝同啟示｜攻略</title>
 <meta name="description" content="白銀之城每個角色行裝、啟示同四條終局詞條，連版本改動時間線。">
 <style>
-:root{--bg:#10131a;--card:#1a1f2b;--line:#39415a;--text:#eef1f8;--muted:#aab3c5;--silver:#c9d2e3;--accent:#e8a04c}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;background:radial-gradient(900px 500px at 80% -10%,#2a3350,transparent),var(--bg);color:var(--text);line-height:1.55}
+:root{--bg:#10131a;--card:rgba(20,25,38,.82);--pickup-bg:none;--line:#39415a;--text:#eef1f8;--muted:#aab3c5;--silver:#c9d2e3;--accent:#e8a04c}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.55;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background-image:var(--pickup-bg);background-size:cover;background-position:center 22%;background-repeat:no-repeat;transform:scale(1.04);transition:opacity .8s ease}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,16,.38) 0%,rgba(8,10,16,.72) 42%,rgba(8,10,16,.94) 78%,#080a10 100%),radial-gradient(900px 520px at 80% -10%,rgba(42,51,80,.35),transparent)}
+@media(max-width:640px){body::before{background-position:center 18%}}
+.pickup{display:inline-flex;gap:8px;align-items:center;margin-top:10px;padding:6px 14px;border:1px solid rgba(232,160,76,.65);border-radius:999px;background:rgba(10,12,20,.55);backdrop-filter:blur(6px);color:#ffd9a8;font-size:14px}
+.card,.detail,button.tab,input[type=search]{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header,main,footer{text-shadow:0 1px 8px rgba(0,0,0,.45)}
 header{padding:28px 18px 14px;max-width:1100px;margin:auto}h1{margin:0;font-size:clamp(24px,5vw,38px);letter-spacing:.02em}h1 .mag{color:var(--accent)}
 .sub{color:var(--muted)}main{max-width:1100px;margin:auto;padding:0 18px 40px}
 nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}button.tab{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;font-size:15px}
@@ -29,7 +35,7 @@ th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14p
 </style></head><body>
 <header><h1><span class="mag">🔍</span> 白銀之城角色行裝同啟示</h1>
 <p class="sub">每個角色行裝、啟示、四條終局詞條，連版本改動。攻略有分歧嘅地方會標明，未公布嘅唔估。</p>
-<p class="sub" id="checked"></p></header>
+<p class="sub" id="checked"></p><p class="pickup" id="pickup" hidden></p></header>
 <main>
 <nav><button class="tab on" data-v="roster">角色名冊</button><button class="tab" data-v="affix">終局詞條總覽</button><button class="tab" data-v="versions">版本改動</button></nav>
 <section id="v-roster"><input type="search" id="q" placeholder="搜尋角色／行裝／啟示／詞條…" aria-label="搜尋">
@@ -43,7 +49,14 @@ let DATA=null,sel=null;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function avatar(c){const initial=esc((c.nameZh||"?").slice(0,1));
 return `<span class="avatarwrap"><span class="avatar avatar-fallback" aria-hidden="true">${initial}</span><img class="avatar" src="assets/${esc(c.slug)}.webp" alt="${esc(c.nameZh)}頭像" loading="lazy" onerror="this.remove()"></span>`;}
-async function load(){const r=await fetch("data.json");DATA=await r.json();
+function currentPickup(){const list=DATA.pickupSchedule||(DATA.pickup?[DATA.pickup]:[]);const now=new Date();
+return list.find(x=>(!x.starts||now>=new Date(x.starts))&&(!x.ends||now<=new Date(x.ends)))||list[list.length-1]||null;}
+function applyPickup(){const pk=currentPickup();if(!pk)return;
+document.documentElement.style.setProperty("--pickup-bg",`url("${pk.bg}")`);
+const el=document.getElementById("pickup");el.hidden=false;
+const end=pk.ends?`｜至 ${new Date(pk.ends).toLocaleString("zh-HK",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}`:"";
+el.textContent=`✦ 當前 UP：${pk.nameZh}（${pk.nameEn}）${end}`;}
+async function load(){const r=await fetch("data.json");DATA=await r.json();applyPickup();
 document.getElementById("checked").textContent="上次檢查更新："+new Date(DATA.lastChecked).toLocaleString("zh-HK")+"｜角色 "+DATA.characters.length+" 名";
 renderGrid("");renderAffix();renderVersions();}
 function matches(c,q){if(!q)return true;const hay=[c.nameZh,c.nameEn,c.element,c.identity,c.style,c.gearZh,c.gearEn,c.revelationZh,c.revelationEn,...c.affixPriority].join(" ").toLowerCase();return hay.includes(q.toLowerCase());}
