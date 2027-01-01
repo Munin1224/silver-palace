@@ -21,6 +21,11 @@ th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14p
 .ev:before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
 .ev h3{margin:0}.date{color:var(--accent);font-size:13px}a{color:var(--accent)}
 .scroll{overflow-x:auto}footer{color:var(--muted);font-size:13px;max-width:1100px;margin:auto;padding:0 18px 30px}
+.cardhead{display:flex;gap:12px;align-items:center;margin-bottom:8px}.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--line);flex:0 0 auto;background:#242b3d}
+.avatar-fallback{display:flex;align-items:center;justify-content:center;font-size:24px;color:var(--accent);font-weight:700}
+.detailhead{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.detailhead .avatar{width:96px;height:96px;border-color:var(--accent)}
+.affixchar{display:flex;gap:8px;align-items:center}.affixchar .avatar{width:36px;height:36px;border-width:1px}.affixchar .avatar-fallback{font-size:15px}
+.avatarwrap{position:relative;flex:0 0 auto;line-height:0}.avatarwrap img.avatar{position:absolute;inset:0;margin:0}
 </style></head><body>
 <header><h1><span class="mag">🔍</span> 白銀之城角色行裝同啟示</h1>
 <p class="sub">每個角色行裝、啟示、四條終局詞條，連版本改動。攻略有分歧嘅地方會標明，未公布嘅唔估。</p>
@@ -36,17 +41,19 @@ th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14p
 <script>
 let DATA=null,sel=null;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function avatar(c){const initial=esc((c.nameZh||"?").slice(0,1));
+return `<span class="avatarwrap"><span class="avatar avatar-fallback" aria-hidden="true">${initial}</span><img class="avatar" src="assets/${esc(c.slug)}.webp" alt="${esc(c.nameZh)}頭像" loading="lazy" onerror="this.remove()"></span>`;}
 async function load(){const r=await fetch("data.json");DATA=await r.json();
 document.getElementById("checked").textContent="上次檢查更新："+new Date(DATA.lastChecked).toLocaleString("zh-HK")+"｜角色 "+DATA.characters.length+" 名";
 renderGrid("");renderAffix();renderVersions();}
 function matches(c,q){if(!q)return true;const hay=[c.nameZh,c.nameEn,c.element,c.identity,c.style,c.gearZh,c.gearEn,c.revelationZh,c.revelationEn,...c.affixPriority].join(" ").toLowerCase();return hay.includes(q.toLowerCase());}
 function renderGrid(q){const g=document.getElementById("grid");g.innerHTML=DATA.characters.filter(c=>matches(c,q)).map(c=>
-`<button class="card" onclick="show('${c.slug}')"><h3>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h3><div class="meta">${esc(c.nameEn)}｜${esc(c.element)}｜${esc(c.identity)}｜${esc(c.style)}${c.status==="upcoming"?"｜即將登場":""}</div>
+`<button class="card" onclick="show('${c.slug}')"><div class="cardhead">${avatar(c)}<div><h3>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h3><div class="meta">${esc(c.nameEn)}｜${esc(c.element)}｜${esc(c.identity)}｜${esc(c.style)}${c.status==="upcoming"?"｜即將登場":""}</div></div></div>
 <div>行裝：${esc(c.gearZh||"未公布")}</div><div>啟示：《${esc(c.revelationZh||"未公布")}》</div>
 <div>${c.affixPriority.map(a=>`<span class="tag">${esc(a)}</span>`).join("")}</div></button>`).join("")||"<p class='note'>搵唔到，試下其他關鍵字。</p>";}
 function show(slug){const c=DATA.characters.find(x=>x.slug===slug);sel=c;
-document.getElementById("detail").innerHTML=`<div class="detail"><h2>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h2>
-<div class="meta">${esc(c.nameEn)}｜${esc(c.element)}｜${esc(c.identity)}｜${esc(c.style)}</div>
+document.getElementById("detail").innerHTML=`<div class="detail"><div class="detailhead">${avatar(c)}<div><h2>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h2>
+<div class="meta">${esc(c.nameEn)}｜${esc(c.element)}｜${esc(c.identity)}｜${esc(c.style)}</div></div></div>
 <p><b>行裝：</b>${esc(c.gearZh||"未公布")}${c.gearEn?" ("+esc(c.gearEn)+")":""}<br><b>啟示：</b>《${esc(c.revelationZh||"未公布")}》${c.revelationEn?" ("+esc(c.revelationEn)+")":""}</p>
 ${c.threshold?`<p><b>關鍵門檻：</b>${esc(c.threshold)}</p>`:""}
 <h3>四條終局詞條（1→4）</h3>${c.affixDetail.length?`<div class="scroll"><table><thead><tr><th>#</th><th>詞條</th><th>數值</th><th>點解</th></tr></thead><tbody>
@@ -57,7 +64,7 @@ ${c.altText?`<p class="note"><b>備選：</b>${esc(c.altText)}</p>`:""}
 ${c.conflictNote?`<p class="warn"><b>攻略分歧：</b>${esc(c.conflictNote)}</p>`:""}
 </div>`;document.getElementById("detail").scrollIntoView({behavior:"smooth"});}
 function renderAffix(){document.querySelector("#affixTable tbody").innerHTML=DATA.characters.map(c=>
-`<tr><td><a href="#" onclick="goRoster('${c.slug}');return false">${esc(c.nameZh)}</a></td>${[0,1,2,3].map(i=>`<td>${esc(c.affixPriority[i]||"—")}</td>`).join("")}</tr>`).join("");}
+`<tr><td><span class="affixchar">${avatar(c)}<a href="#" onclick="goRoster('${c.slug}');return false">${esc(c.nameZh)}</a></span></td>${[0,1,2,3].map(i=>`<td>${esc(c.affixPriority[i]||"—")}</td>`).join("")}</tr>`).join("");}
 function goRoster(slug){switchView("roster");show(slug);}
 function renderVersions(){document.getElementById("timeline").innerHTML=DATA.versions.map(v=>
 `<div class="ev"><div class="date">${esc(v.date)}｜${esc(v.version)}</div><h3>${esc(v.title)}</h3>

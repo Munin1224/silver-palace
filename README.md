@@ -6,6 +6,7 @@
 ## 檔案
 - `index.html` — 單頁網站（角色名冊搜尋、角色詳情、四條終局詞條、終局詞條總覽、版本改動時間線）
 - `data.json` — 角色／版本資料，網站開嗰陣讀取
+- `assets/<slug>.webp` — 角色頭像（20 名已登場角色；絆生未有圖，網站會顯示首字 placeholder）。發布／更新時要連 `assets/` 資料夾一齊上載，唔好淨上 index.html 同 data.json
 - `build_data.py` — 由空間 `gethome` 資料重建 `data.json` 嘅腳本（備用）
 
 ## 更新資料
