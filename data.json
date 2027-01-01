@@ -1056,7 +1056,8 @@
       "hero": "assets/bg-cinderella-hero.webp",
       "starts": "2026-12-14T00:00:00+08:00",
       "ends": "2027-01-04T11:59:00+08:00",
-      "label": "限時劇目 UP 中"
+      "label": "限時劇目 UP 中",
+      "stand": "assets/stand-cinderella.webp"
     },
     {
       "slug": "red-rose",
@@ -1066,7 +1067,8 @@
       "hero": "assets/bg-red-rose-hero.webp",
       "starts": "2027-01-04T12:00:00+08:00",
       "ends": null,
-      "label": "限時劇目 UP 中"
+      "label": "限時劇目 UP 中",
+      "stand": "assets/stand-red-rose.webp"
     }
   ],
   "pickup": {
@@ -1077,6 +1079,7 @@
     "hero": "assets/bg-cinderella-hero.webp",
     "starts": "2026-12-14T00:00:00+08:00",
     "ends": "2027-01-04T11:59:00+08:00",
-    "label": "限時劇目 UP 中"
+    "label": "限時劇目 UP 中",
+    "stand": "assets/stand-cinderella.webp"
   }
 }
