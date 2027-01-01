@@ -56,7 +56,7 @@ th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14p
 <header><h1><span class="mag">🔍</span> 白銀之城角色行裝同啟示</h1>
 <p class="sub">每個角色行裝、啟示、四條終局詞條，連版本改動。攻略有分歧嘅地方會標明，未公布嘅唔估。</p>
 <p class="sub" id="checked"></p><p class="pickup" id="pickup" hidden></p>
-<button type="button" class="hero" id="hero" data-slug="cinderella" aria-label="撳入去睇灰姑娘嘅行裝同啟示"><picture><source id="heroStand" media="(max-width:640px)" type="image/jpeg" srcset="assets/stand-cinderella.jpg"><source id="heroWebp" media="(min-width:641px)" type="image/webp" srcset="assets/bg-cinderella-hero.webp"><img id="heroImg" src="assets/bg-cinderella-hero.jpg" alt="灰姑娘當前 UP 大圖" loading="eager" fetchpriority="high" decoding="async"></picture><span class="hero-cta" id="heroCta">撳入去睇行裝同啟示 →</span></button></header>
+<button type="button" class="hero" id="hero" data-slug="cinderella" aria-label="撳入去睇灰姑娘嘅行裝同啟示"><picture><source id="heroStand" media="(max-width:640px)" type="image/jpeg" srcset="assets/stand-cinderella.jpg"><source id="heroWebp" media="(min-width:641px)" type="image/jpeg" srcset="assets/bg-cinderella-hero.jpg"><img id="heroImg" src="assets/bg-cinderella-hero.jpg" alt="灰姑娘當前 UP 大圖" loading="eager" fetchpriority="high" decoding="async"></picture><span class="hero-cta" id="heroCta">撳入去睇行裝同啟示 →</span></button></header>
 <main>
 <nav><button class="tab on" data-v="roster">角色名冊</button><button class="tab" data-v="affix">終局詞條總覽</button><button class="tab" data-v="versions">版本改動</button></nav>
 <section id="v-roster"><input type="search" id="q" placeholder="搜尋角色／行裝／啟示／詞條…" aria-label="搜尋">
@@ -78,11 +78,11 @@ const el=document.getElementById("pickup");el.hidden=false;
 const end=pk.ends?`｜至 ${new Date(pk.ends).toLocaleString("zh-HK",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}`:"";
 el.textContent=`✦ 當前 UP：${pk.nameZh}（${pk.nameEn}）${end}`;
 const hero=document.getElementById("hero"),img=document.getElementById("heroImg");
-const heroJpg=pk.heroJpg||(pk.hero||pk.bg).replace(/\.webp$/,".jpg");
+const heroJpg=(pk.heroJpg||pk.hero)Jpg||((pk.heroJpg||pk.hero)||pk.bg).replace(/\.webp$/,".jpg");
 img.onerror=()=>{const fb=pk.bg.replace(/\.webp$/,".jpg");if(img.dataset.fbk!==fb){img.dataset.fbk=fb;img.src=fb;}};
 if(!img.src.endsWith(heroJpg))img.src=heroJpg;
 const webp=document.getElementById("heroWebp");
-if(webp&&pk.hero&&!webp.srcset.endsWith(pk.hero))webp.srcset=pk.hero;
+if(webp&&(pk.heroJpg||pk.hero)&&!webp.srcset.endsWith((pk.heroJpg||pk.hero)))webp.srcset=(pk.heroJpg||pk.hero);
 const stand=document.getElementById("heroStand");
 const standJpg=pk.standJpg||(pk.stand||"").replace(/\.webp$/,".jpg");
 if(stand&&standJpg&&!stand.srcset.endsWith(standJpg))stand.srcset=standJpg;
