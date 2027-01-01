@@ -2,13 +2,14 @@
 <html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>白銀之城角色行裝同啟示｜攻略</title>
 <meta name="description" content="白銀之城每個角色行裝、啟示同四條終局詞條，連版本改動時間線。">
+<link rel="preload" as="image" href="assets/bg-cinderella-hero.webp" fetchpriority="high">
 <style>
 :root{--bg:#10131a;--card:rgba(20,25,38,.82);--pickup-bg:none;--line:#39415a;--text:#eef1f8;--muted:#aab3c5;--silver:#c9d2e3;--accent:#e8a04c}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.55;min-height:100vh}
 body::before{content:"";position:fixed;inset:0;z-index:-2;background-image:var(--pickup-bg);background-size:cover;background-position:center 22%;background-repeat:no-repeat;transform:scale(1.04);transition:opacity .8s ease}
 body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,16,.38) 0%,rgba(8,10,16,.72) 42%,rgba(8,10,16,.94) 78%,#080a10 100%),radial-gradient(900px 520px at 80% -10%,rgba(42,51,80,.35),transparent)}
-.hero{margin-top:14px;border-radius:16px;overflow:hidden;border:1px solid rgba(232,160,76,.45);position:relative;box-shadow:0 12px 36px rgba(0,0,0,.45)}
-.hero img{display:block;width:100%;height:clamp(220px,38vh,340px);object-fit:cover;object-position:center 28%}
+.hero{margin-top:14px;border-radius:16px;overflow:hidden;border:1px solid rgba(232,160,76,.45);position:relative;box-shadow:0 12px 36px rgba(0,0,0,.45);background:linear-gradient(135deg,#2a3350 0%,#171c2a 55%,#0d1018 100%);min-height:220px}
+.hero img{display:block;width:100%;height:clamp(220px,38vh,340px);object-fit:cover;object-position:center 28%;opacity:1;visibility:visible;position:relative;z-index:0;background:linear-gradient(135deg,#2a3350,#171c2a)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,10,16,.55) 100%);pointer-events:none}
 @media(max-width:640px){
 body::before{background-position:50% 16%;background-size:auto 72vh;transform:none}
@@ -47,7 +48,7 @@ th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14p
 <header><h1><span class="mag">🔍</span> 白銀之城角色行裝同啟示</h1>
 <p class="sub">每個角色行裝、啟示、四條終局詞條，連版本改動。攻略有分歧嘅地方會標明，未公布嘅唔估。</p>
 <p class="sub" id="checked"></p><p class="pickup" id="pickup" hidden></p>
-<div class="hero" id="hero" hidden><img id="heroImg" alt=""></div></header>
+<div class="hero" id="hero"><img id="heroImg" src="assets/bg-cinderella-hero.webp" alt="灰姑娘當前 UP 大圖" loading="eager" fetchpriority="high" decoding="async"></div></header>
 <main>
 <nav><button class="tab on" data-v="roster">角色名冊</button><button class="tab" data-v="affix">終局詞條總覽</button><button class="tab" data-v="versions">版本改動</button></nav>
 <section id="v-roster"><input type="search" id="q" placeholder="搜尋角色／行裝／啟示／詞條…" aria-label="搜尋">
@@ -69,7 +70,10 @@ const el=document.getElementById("pickup");el.hidden=false;
 const end=pk.ends?`｜至 ${new Date(pk.ends).toLocaleString("zh-HK",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}`:"";
 el.textContent=`✦ 當前 UP：${pk.nameZh}（${pk.nameEn}）${end}`;
 const hero=document.getElementById("hero"),img=document.getElementById("heroImg");
-img.src=pk.bg;img.alt=`${pk.nameZh}當前 UP 大圖`;hero.hidden=false;}
+const heroSrc=pk.hero||pk.bg;
+img.onerror=()=>{if(img.dataset.fbk!==pk.bg){img.dataset.fbk=pk.bg;img.src=pk.bg;}};
+if(!img.src.endsWith(heroSrc))img.src=heroSrc;
+img.alt=`${pk.nameZh}當前 UP 大圖`;hero.hidden=false;}
 async function load(){const r=await fetch("data.json");DATA=await r.json();applyPickup();
 document.getElementById("checked").textContent="上次檢查更新："+new Date(DATA.lastChecked).toLocaleString("zh-HK")+"｜角色 "+DATA.characters.length+" 名";
 renderGrid("");renderAffix();renderVersions();}

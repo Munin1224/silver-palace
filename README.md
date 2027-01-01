@@ -31,5 +31,6 @@
 ## Pickup 背景圖
 - 網站背景係當前限時劇目 UP 角色嘅大圖，加深色漸層遮罩保持文字清晰；頁首會顯示「當前 UP」。
 - 背景由 `data.json` 嘅 `pickupSchedule` 驅動，瀏覽器按日期自動揀：灰姑娘（至 2027-01-04 11:59 +08:00）→ 紅薔薇（2027-01-04 12:00 起），唔使人手改。
-- 背景圖放 `assets/bg-<slug>.webp`（現有 `bg-cinderella.webp`、`bg-red-rose.webp`，官方宣傳圖，©Elementa）。發布時要連新背景圖一齊上載 `assets/`。
-- 加下一個池：1) 放新大圖入 `assets/bg-<slug>.webp`（橫圖最好，唔好有劇透真名文字）；2) 喺 `build_data.py` 嘅 `pickup_schedule` 同 `data.json` 嘅 `pickupSchedule` 各加一條（slug、公開顯示名、bg、starts/ends +08:00）；3) 將上一條嘅 `ends` 改做新池開始前一刻。每日同步重建 data.json 時必須保留 `pickupSchedule`，唔好整甩。
+- 背景圖放 `assets/bg-<slug>.webp`（現有 `bg-cinderella.webp`、`bg-red-rose.webp`，官方宣傳圖，©Elementa），用嚟做頁面背景。發布時要連新背景圖一齊上載 `assets/`。
+- 頁首 hero 大圖用較細嘅優化版 `assets/bg-<slug>-hero.webp`（闊 1280、quality ~80；現有 `bg-cinderella-hero.webp`、`bg-red-rose-hero.webp`），`pickupSchedule` 每條同時有 `bg` 同 `hero` 欄位。`index.html` 嘅 hero `<img>` 預設已寫死當前 hero 圖（`loading=eager`、`fetchpriority=high`）兼有 preload，唔使等 data.json fetch 完先有圖，JS 之後按日期換圖；hero 載入失敗會 fallback 去全尺寸 `bg`。換池嗰陣記得同時更新 index.html 預設 hero src／preload，或者靠 JS 換圖（預設圖只係首屏保底）。
+- 加下一個池：1) 放新大圖入 `assets/bg-<slug>.webp`（橫圖最好，唔好有劇透真名文字），再整優化版 `assets/bg-<slug>-hero.webp`（闊 1280、quality ~80）；2) 喺 `build_data.py` 嘅 `pickup_schedule` 同 `data.json` 嘅 `pickupSchedule` 各加一條（slug、公開顯示名、bg、hero、starts/ends +08:00）；3) 將上一條嘅 `ends` 改做新池開始前一刻。每日同步重建 data.json 時必須保留 `pickupSchedule`（連 `hero` 欄位），唔好整甩。
