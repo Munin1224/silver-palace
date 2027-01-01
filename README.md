@@ -36,3 +36,4 @@
 - 加下一個池：1) 放新大圖入 `assets/bg-<slug>.webp`（橫圖最好，唔好有劇透真名文字），再整優化版 `assets/bg-<slug>-hero.webp`（闊 1280、quality ~80）；2) 喺 `build_data.py` 嘅 `pickup_schedule` 同 `data.json` 嘅 `pickupSchedule` 各加一條（slug、公開顯示名、bg、hero、starts/ends +08:00）；3) 將上一條嘅 `ends` 改做新池開始前一刻。每日同步重建 data.json 時必須保留 `pickupSchedule`（連 `hero` 欄位），唔好整甩。
 
 - 手機版（≤640px）頁首 hero 用企立繪 `assets/stand-<slug>.webp`（`<picture>` source，JS 按 pickupSchedule 同步換；現有 `stand-cinderella.webp` 600×1062、`stand-red-rose.webp` 800×1416，官方 title page 立繪裁走底部名字字，©Elementa）；電腦版（>640px）保留宣傳大圖 bg/hero。加新池時同時放 stand 圖並喺 schedule 加 `stand` 欄位，index.html 預設 stand srcset/preload 只係首屏保底。
+- 頁首 UP banner/hero 本身係快捷鍵（`<button id="hero">`，成幅圖可撳，手機 tap target 大，鍵盤 Tab + Enter/Space 都得）：撳入去會切返角色名冊、展開當前 UP 角色嘅詳情（行裝＋啟示＋四條終局詞條）、捲去嗰度並短暫 highlight；右下角有「撳入去睇<角色>行裝同啟示 →」提示。目標角色由 `pickupSchedule` 嘅 `slug` 決定（而家灰姑娘，2027-01-04 12:00 起自動紅薔薇），slug 必須同 `data.json` characters 嘅 slug 一致；加新池只要 schedule slug 啱，快捷鍵自動跟。

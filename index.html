@@ -9,9 +9,16 @@
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.55;min-height:100vh}
 body::before{content:"";position:fixed;inset:0;z-index:-2;background-image:var(--pickup-bg);background-size:cover;background-position:center 22%;background-repeat:no-repeat;transform:scale(1.04);transition:opacity .8s ease}
 body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,16,.38) 0%,rgba(8,10,16,.72) 42%,rgba(8,10,16,.94) 78%,#080a10 100%),radial-gradient(900px 520px at 80% -10%,rgba(42,51,80,.35),transparent)}
-.hero{margin-top:14px;border-radius:16px;overflow:hidden;border:1px solid rgba(232,160,76,.45);position:relative;box-shadow:0 12px 36px rgba(0,0,0,.45);background:linear-gradient(135deg,#2a3350 0%,#171c2a 55%,#0d1018 100%);min-height:220px}
+.hero{display:block;width:100%;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;margin-top:14px;border-radius:16px;overflow:hidden;border:1px solid rgba(232,160,76,.45);position:relative;box-shadow:0 12px 36px rgba(0,0,0,.45);background:linear-gradient(135deg,#2a3350 0%,#171c2a 55%,#0d1018 100%);min-height:220px}
 .hero img{display:block;width:100%;height:clamp(220px,38vh,340px);object-fit:cover;object-position:center 28%;opacity:1;visibility:visible;position:relative;z-index:0;background:linear-gradient(135deg,#2a3350,#171c2a)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,10,16,.55) 100%);pointer-events:none}
+.hero:hover{border-color:var(--accent)}
+.hero:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero-cta{position:absolute;right:14px;bottom:14px;z-index:1;display:inline-flex;align-items:center;gap:6px;padding:10px 16px;min-height:44px;border-radius:999px;border:1px solid rgba(232,160,76,.8);background:rgba(10,12,20,.78);backdrop-filter:blur(6px);color:#ffd9a8;font-size:15px;font-weight:600;pointer-events:none}
+@media(max-width:640px){.hero-cta{right:12px;bottom:12px;font-size:15px;padding:11px 16px}}
+.detail.highlight{animation:detailPulse 1.6s ease}
+@keyframes detailPulse{0%{box-shadow:0 0 0 0 rgba(232,160,76,.85)}35%{box-shadow:0 0 0 6px rgba(232,160,76,.45)}100%{box-shadow:0 0 0 0 rgba(232,160,76,0)}}
+@media(prefers-reduced-motion:reduce){.detail.highlight{animation:none;box-shadow:0 0 0 3px rgba(232,160,76,.6)}}
 @media(max-width:640px){
 body::before{background-position:50% 16%;background-size:auto 72vh;transform:none}
 body::after{background:linear-gradient(180deg,rgba(8,10,16,.10) 0%,rgba(8,10,16,.34) 30%,rgba(8,10,16,.82) 62%,#080a10 100%)}
@@ -49,7 +56,7 @@ th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14p
 <header><h1><span class="mag">🔍</span> 白銀之城角色行裝同啟示</h1>
 <p class="sub">每個角色行裝、啟示、四條終局詞條，連版本改動。攻略有分歧嘅地方會標明，未公布嘅唔估。</p>
 <p class="sub" id="checked"></p><p class="pickup" id="pickup" hidden></p>
-<div class="hero" id="hero"><picture><source id="heroStand" media="(max-width:640px)" srcset="assets/stand-cinderella.webp"><img id="heroImg" src="assets/bg-cinderella-hero.webp" alt="灰姑娘當前 UP 大圖" loading="eager" fetchpriority="high" decoding="async"></picture></div></header>
+<button type="button" class="hero" id="hero" data-slug="cinderella" aria-label="撳入去睇灰姑娘嘅行裝同啟示"><picture><source id="heroStand" media="(max-width:640px)" srcset="assets/stand-cinderella.webp"><img id="heroImg" src="assets/bg-cinderella-hero.webp" alt="灰姑娘當前 UP 大圖" loading="eager" fetchpriority="high" decoding="async"></picture><span class="hero-cta" id="heroCta">撳入去睇行裝同啟示 →</span></button></header>
 <main>
 <nav><button class="tab on" data-v="roster">角色名冊</button><button class="tab" data-v="affix">終局詞條總覽</button><button class="tab" data-v="versions">版本改動</button></nav>
 <section id="v-roster"><input type="search" id="q" placeholder="搜尋角色／行裝／啟示／詞條…" aria-label="搜尋">
@@ -59,7 +66,7 @@ th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14p
 <section id="v-versions" hidden><div class="timeline" id="timeline"></div></section>
 </main><footer>資料來源見版本改動各條連結；配裝以攻略推薦為準，遊戲內附記池請自行確認。</footer>
 <script>
-let DATA=null,sel=null;
+let DATA=null,sel=null,pendingPickup=false;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function avatar(c){const initial=esc((c.nameZh||"?").slice(0,1));
 return `<span class="avatarwrap"><span class="avatar avatar-fallback" aria-hidden="true">${initial}</span><img class="avatar" src="assets/${esc(c.slug)}.webp" alt="${esc(c.nameZh)}頭像" loading="lazy" onerror="this.remove()"></span>`;}
@@ -76,17 +83,17 @@ img.onerror=()=>{if(img.dataset.fbk!==pk.bg){img.dataset.fbk=pk.bg;img.src=pk.bg
 if(!img.src.endsWith(heroSrc))img.src=heroSrc;
 const stand=document.getElementById("heroStand");
 if(stand&&pk.stand&&!stand.srcset.endsWith(pk.stand))stand.srcset=pk.stand;
-img.alt=`${pk.nameZh}當前 UP 大圖`;hero.hidden=false;}
+img.alt=`${pk.nameZh}當前 UP 大圖`;hero.hidden=false;hero.dataset.slug=pk.slug;hero.setAttribute("aria-label",`撳入去睇${pk.nameZh}嘅行裝同啟示`);const cta=document.getElementById("heroCta");if(cta)cta.textContent=`撳入去睇${pk.nameZh}行裝同啟示 →`;}
 async function load(){const r=await fetch("data.json");DATA=await r.json();applyPickup();
 document.getElementById("checked").textContent="上次檢查更新："+new Date(DATA.lastChecked).toLocaleString("zh-HK")+"｜角色 "+DATA.characters.length+" 名";
-renderGrid("");renderAffix();renderVersions();}
+renderGrid("");renderAffix();renderVersions();if(pendingPickup){pendingPickup=false;openPickup();}}
 function matches(c,q){if(!q)return true;const hay=[c.nameZh,c.nameEn,c.element,c.identity,c.style,c.gearZh,c.gearEn,c.revelationZh,c.revelationEn,...c.affixPriority].join(" ").toLowerCase();return hay.includes(q.toLowerCase());}
 function renderGrid(q){const g=document.getElementById("grid");g.innerHTML=DATA.characters.filter(c=>matches(c,q)).map(c=>
 `<button class="card" onclick="show('${c.slug}')"><div class="cardhead">${avatar(c)}<div><h3>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h3><div class="meta">${esc(c.nameEn)}｜${esc(c.element)}｜${esc(c.identity)}｜${esc(c.style)}${c.status==="upcoming"?"｜即將登場":""}</div></div></div>
 <div>行裝：${esc(c.gearZh||"未公布")}</div><div>啟示：《${esc(c.revelationZh||"未公布")}》</div>
 <div>${c.affixPriority.map(a=>`<span class="tag">${esc(a)}</span>`).join("")}</div></button>`).join("")||"<p class='note'>搵唔到，試下其他關鍵字。</p>";}
-function show(slug){const c=DATA.characters.find(x=>x.slug===slug);sel=c;
-document.getElementById("detail").innerHTML=`<div class="detail"><div class="detailhead">${avatar(c)}<div><h2>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h2>
+function show(slug){const c=DATA.characters.find(x=>x.slug===slug);if(!c)return;sel=c;
+document.getElementById("detail").innerHTML=`<div class="detail highlight" id="detail-${esc(c.slug)}" tabindex="-1"><div class="detailhead">${avatar(c)}<div><h2>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h2>
 <div class="meta">${esc(c.nameEn)}｜${esc(c.element)}｜${esc(c.identity)}｜${esc(c.style)}</div></div></div>
 <p><b>行裝：</b>${esc(c.gearZh||"未公布")}${c.gearEn?" ("+esc(c.gearEn)+")":""}<br><b>啟示：</b>《${esc(c.revelationZh||"未公布")}》${c.revelationEn?" ("+esc(c.revelationEn)+")":""}</p>
 ${c.threshold?`<p><b>關鍵門檻：</b>${esc(c.threshold)}</p>`:""}
@@ -96,7 +103,7 @@ ${c.affixStandins?`<p class="note"><b>替補詞條：</b>${esc(c.affixStandins)}
 ${c.affixNote?`<p class="note">${esc(c.affixNote)}</p>`:""}
 ${c.altText?`<p class="note"><b>備選：</b>${esc(c.altText)}</p>`:""}
 ${c.conflictNote?`<p class="warn"><b>攻略分歧：</b>${esc(c.conflictNote)}</p>`:""}
-</div>`;document.getElementById("detail").scrollIntoView({behavior:"smooth"});}
+</div>`;const d=document.querySelector("#detail .detail");const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;d.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});setTimeout(()=>d.classList.remove("highlight"),1700);}
 function renderAffix(){document.querySelector("#affixTable tbody").innerHTML=DATA.characters.map(c=>
 `<tr><td><span class="affixchar">${avatar(c)}<a href="#" onclick="goRoster('${c.slug}');return false">${esc(c.nameZh)}</a></span></td>${[0,1,2,3].map(i=>`<td>${esc(c.affixPriority[i]||"—")}</td>`).join("")}</tr>`).join("");}
 function goRoster(slug){switchView("roster");show(slug);}
@@ -108,5 +115,7 @@ function switchView(v){document.querySelectorAll(".tab").forEach(t=>t.classList.
 ["roster","affix","versions"].forEach(x=>document.getElementById("v-"+x).hidden=x!==v);}
 document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>switchView(t.dataset.v));
 document.getElementById("q").addEventListener("input",e=>renderGrid(e.target.value));
+function openPickup(){if(!DATA){pendingPickup=true;return;}const pk=currentPickup();const slug=(pk&&pk.slug)||document.getElementById("hero").dataset.slug;if(!slug)return;switchView("roster");show(slug);}
+document.getElementById("hero").addEventListener("click",openPickup);
 load().catch(e=>{document.getElementById("grid").innerHTML="<p class='warn'>資料載入失敗，請重新整理。</p>";});
 </script></body></html>
