@@ -3,7 +3,7 @@
     {
       "slug": "detective",
       "nameZh": "偵探",
-      "nameEn": "Munin / Hugin",
+      "nameEn": "Detective",
       "rarity": 5,
       "element": "重力",
       "identity": "英雄",
@@ -50,7 +50,7 @@
     },
     {
       "slug": "cinderella",
-      "nameZh": "灰姑娘（厄什栗）",
+      "nameZh": "灰姑娘",
       "nameEn": "Cinderella",
       "rarity": 5,
       "element": "燃燒",
