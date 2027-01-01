@@ -1057,7 +1057,9 @@
       "starts": "2026-12-14T00:00:00+08:00",
       "ends": "2027-01-04T11:59:00+08:00",
       "label": "限時劇目 UP 中",
-      "stand": "assets/stand-cinderella.webp"
+      "stand": "assets/stand-cinderella.webp",
+      "heroJpg": "assets/bg-cinderella-hero.jpg",
+      "standJpg": "assets/stand-cinderella.jpg"
     },
     {
       "slug": "red-rose",
@@ -1068,7 +1070,9 @@
       "starts": "2027-01-04T12:00:00+08:00",
       "ends": null,
       "label": "限時劇目 UP 中",
-      "stand": "assets/stand-red-rose.webp"
+      "stand": "assets/stand-red-rose.webp",
+      "heroJpg": "assets/bg-red-rose-hero.jpg",
+      "standJpg": "assets/stand-red-rose.jpg"
     }
   ],
   "pickup": {
@@ -1080,6 +1084,8 @@
     "starts": "2026-12-14T00:00:00+08:00",
     "ends": "2027-01-04T11:59:00+08:00",
     "label": "限時劇目 UP 中",
-    "stand": "assets/stand-cinderella.webp"
+    "stand": "assets/stand-cinderella.webp",
+    "heroJpg": "assets/bg-cinderella-hero.jpg",
+    "standJpg": "assets/stand-cinderella.jpg"
   }
 }
