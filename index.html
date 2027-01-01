@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白銀之城角色行裝同啟示｜攻略</title>
+<meta name="description" content="白銀之城每個角色行裝、啟示同四條終局詞條，連版本改動時間線。">
+<style>
+:root{--bg:#10131a;--card:#1a1f2b;--line:#39415a;--text:#eef1f8;--muted:#aab3c5;--silver:#c9d2e3;--accent:#e8a04c}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;background:radial-gradient(900px 500px at 80% -10%,#2a3350,transparent),var(--bg);color:var(--text);line-height:1.55}
+header{padding:28px 18px 14px;max-width:1100px;margin:auto}h1{margin:0;font-size:clamp(24px,5vw,38px);letter-spacing:.02em}h1 .mag{color:var(--accent)}
+.sub{color:var(--muted)}main{max-width:1100px;margin:auto;padding:0 18px 40px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}button.tab{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;font-size:15px}
+button.tab.on{border-color:var(--accent);color:var(--accent)}
+input[type=search]{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;text-align:left;color:var(--text);width:100%}
+.card:hover{border-color:var(--accent)}.card h3{margin:0 0 4px;font-size:18px}.meta{color:var(--muted);font-size:13px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:12px;margin:2px 2px 0 0;color:var(--silver)}
+.detail{background:var(--card);border:1px solid var(--accent);border-radius:14px;padding:18px;margin-top:14px}
+.detail h2{margin:0 0 6px}table{width:100%;border-collapse:collapse;margin:10px 0}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;font-size:14px}
+th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14px}.warn{color:#f0c07a}
+.timeline{border-left:2px solid var(--line);margin:14px 0 0 6px;padding-left:18px}.ev{position:relative;margin-bottom:20px}
+.ev:before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.ev h3{margin:0}.date{color:var(--accent);font-size:13px}a{color:var(--accent)}
+.scroll{overflow-x:auto}footer{color:var(--muted);font-size:13px;max-width:1100px;margin:auto;padding:0 18px 30px}
+</style></head><body>
+<header><h1><span class="mag">🔍</span> 白銀之城角色行裝同啟示</h1>
+<p class="sub">每個角色行裝、啟示、四條終局詞條，連版本改動。攻略有分歧嘅地方會標明，未公布嘅唔估。</p>
+<p class="sub" id="checked"></p></header>
+<main>
+<nav><button class="tab on" data-v="roster">角色名冊</button><button class="tab" data-v="affix">終局詞條總覽</button><button class="tab" data-v="versions">版本改動</button></nav>
+<section id="v-roster"><input type="search" id="q" placeholder="搜尋角色／行裝／啟示／詞條…" aria-label="搜尋">
+<div id="detail"></div><div class="grid" id="grid"></div></section>
+<section id="v-affix" hidden><p class="note">洗詞條規矩：先洗主C；每第 5 抽保底池，唔同啟示池抽數唔同（約 40 抽齊四條至約 60 抽，拉滿約 120–210 抽，平均值）。支援角附記收益細，主C 洗完先到佢哋。</p>
+<div class="scroll"><table id="affixTable"><thead><tr><th>角色</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody></tbody></table></div></section>
+<section id="v-versions" hidden><div class="timeline" id="timeline"></div></section>
+</main><footer>資料來源見版本改動各條連結；配裝以攻略推薦為準，遊戲內附記池請自行確認。</footer>
+<script>
+let DATA=null,sel=null;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function load(){const r=await fetch("data.json");DATA=await r.json();
+document.getElementById("checked").textContent="上次檢查更新："+new Date(DATA.lastChecked).toLocaleString("zh-HK")+"｜角色 "+DATA.characters.length+" 名";
+renderGrid("");renderAffix();renderVersions();}
+function matches(c,q){if(!q)return true;const hay=[c.nameZh,c.nameEn,c.element,c.identity,c.style,c.gearZh,c.gearEn,c.revelationZh,c.revelationEn,...c.affixPriority].join(" ").toLowerCase();return hay.includes(q.toLowerCase());}
+function renderGrid(q){const g=document.getElementById("grid");g.innerHTML=DATA.characters.filter(c=>matches(c,q)).map(c=>
+`<button class="card" onclick="show('${c.slug}')"><h3>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h3><div class="meta">${esc(c.nameEn)}｜${esc(c.element)}｜${esc(c.identity)}｜${esc(c.style)}${c.status==="upcoming"?"｜即將登場":""}</div>
+<div>行裝：${esc(c.gearZh||"未公布")}</div><div>啟示：《${esc(c.revelationZh||"未公布")}》</div>
+<div>${c.affixPriority.map(a=>`<span class="tag">${esc(a)}</span>`).join("")}</div></button>`).join("")||"<p class='note'>搵唔到，試下其他關鍵字。</p>";}
+function show(slug){const c=DATA.characters.find(x=>x.slug===slug);sel=c;
+document.getElementById("detail").innerHTML=`<div class="detail"><h2>${esc(c.nameZh)} ${"★".repeat(c.rarity)}</h2>
+<div class="meta">${esc(c.nameEn)}｜${esc(c.element)}｜${esc(c.identity)}｜${esc(c.style)}</div>
+<p><b>行裝：</b>${esc(c.gearZh||"未公布")}${c.gearEn?" ("+esc(c.gearEn)+")":""}<br><b>啟示：</b>《${esc(c.revelationZh||"未公布")}》${c.revelationEn?" ("+esc(c.revelationEn)+")":""}</p>
+${c.threshold?`<p><b>關鍵門檻：</b>${esc(c.threshold)}</p>`:""}
+<h3>四條終局詞條（1→4）</h3>${c.affixDetail.length?`<div class="scroll"><table><thead><tr><th>#</th><th>詞條</th><th>數值</th><th>點解</th></tr></thead><tbody>
+${c.affixDetail.map((a,i)=>`<tr><td>${i+1}</td><td>${esc(a.name)}</td><td>${esc(a.value)}</td><td>${esc(a.why)}</td></tr>`).join("")}</tbody></table></div>`:"<p class='note'>未公布，唔估。</p>"}
+${c.affixStandins?`<p class="note"><b>替補詞條：</b>${esc(c.affixStandins)}</p>`:""}
+${c.affixNote?`<p class="note">${esc(c.affixNote)}</p>`:""}
+${c.altText?`<p class="note"><b>備選：</b>${esc(c.altText)}</p>`:""}
+${c.conflictNote?`<p class="warn"><b>攻略分歧：</b>${esc(c.conflictNote)}</p>`:""}
+</div>`;document.getElementById("detail").scrollIntoView({behavior:"smooth"});}
+function renderAffix(){document.querySelector("#affixTable tbody").innerHTML=DATA.characters.map(c=>
+`<tr><td><a href="#" onclick="goRoster('${c.slug}');return false">${esc(c.nameZh)}</a></td>${[0,1,2,3].map(i=>`<td>${esc(c.affixPriority[i]||"—")}</td>`).join("")}</tr>`).join("");}
+function goRoster(slug){switchView("roster");show(slug);}
+function renderVersions(){document.getElementById("timeline").innerHTML=DATA.versions.map(v=>
+`<div class="ev"><div class="date">${esc(v.date)}｜${esc(v.version)}</div><h3>${esc(v.title)}</h3>
+<p>${esc(v.summary)}</p><p class="note"><b>受影響：</b>${esc(v.charactersAffected)}<br><b>配裝影響：</b>${esc(v.buildImpact)}</p>
+${v.sourceUrl?`<a href="${esc(v.sourceUrl)}" target="_blank" rel="noopener">來源</a>`:""}</div>`).join("");}
+function switchView(v){document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.dataset.v===v));
+["roster","affix","versions"].forEach(x=>document.getElementById("v-"+x).hidden=x!==v);}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>switchView(t.dataset.v));
+document.getElementById("q").addEventListener("input",e=>renderGrid(e.target.value));
+load().catch(e=>{document.getElementById("grid").innerHTML="<p class='warn'>資料載入失敗，請重新整理。</p>";});
+</script></body></html>

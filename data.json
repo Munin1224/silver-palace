@@ -1,0 +1,1050 @@
+{
+  "characters": [
+    {
+      "slug": "detective",
+      "nameZh": "偵探",
+      "nameEn": "Munin / Hugin",
+      "rarity": 5,
+      "element": "重力",
+      "identity": "英雄",
+      "style": "戰技輸出",
+      "status": "released",
+      "gearZh": "天授君權",
+      "gearEn": "Queen's Divine Right",
+      "revelationZh": "莫戈街慘案",
+      "revelationEn": "The Murders in Morgue Street",
+      "threshold": "天授君權：暴擊率過 50% 先開到奇襲後 +12% 傷害（16 秒），係成套嘅門檻。",
+      "altText": "啟示備選：《最後一葉》——有中文攻略列為首選，附記建議暴擊率、暴擊傷害、全技能等級、攻擊力%/技能等級；行裝備選 The Hunter and the Hunted / 火與燼。",
+      "conflictNote": "啟示首選有分歧：快速配裝／一覽表係《莫戈街慘案》，部分中文攻略推《最後一葉》；英文表稱《最後一葉》附記池唔同，中文攻略則建議喺佢身上洗暴擊率／暴擊傷害，揀之前先喺遊戲內確認附記池。",
+      "affixNote": "實測用《最後一葉》（暴擊池）；用《莫戈街慘案》同屬暴擊池，四條一樣。約 40 抽齊四條、120 抽拉滿（平均）。",
+      "affixStandins": "攻擊力%、戰技傷害加成（未齊四條前先留住）",
+      "affixPriority": [
+        "暴擊率",
+        "全技能等級",
+        "暴擊傷害",
+        "戰技等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "暴擊率",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "第一優先：過 50% 先開天授君權奇襲後 +12% 傷害，係成套門檻"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "普攻、戰技、絕技、奇襲一齊升，偵探每個技能都有份輸出"
+        },
+        {
+          "name": "暴擊傷害",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "同暴擊率配成雙暴，比例約 1:2 最抵"
+        },
+        {
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "主力傷害嚟自戰技，第四條補戰技等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "cinderella",
+      "nameZh": "灰姑娘（厄什栗）",
+      "nameEn": "Cinderella",
+      "rarity": 5,
+      "element": "燃燒",
+      "identity": "兇手",
+      "style": "戰技輸出",
+      "status": "released",
+      "gearZh": "火與燼",
+      "gearEn": "Embers and Flame",
+      "revelationZh": "灰姑娘",
+      "revelationEn": "Cinderella",
+      "threshold": "常態暴擊率堆到 60–70%+，開絕技「淬火」再 +35%，實戰貼近滿暴；火與燼絕技後暴擊傷害 +48%（20 秒）。",
+      "altText": "啟示次選：《怒海白影》（缺充能／長線時）；行裝備選 The Hunter and the Hunted / 天授君權。專屬動機《石中流火之謎》。",
+      "conflictNote": "",
+      "affixNote": "暴擊率過 100% 就溢出，嗰陣把暴擊率換攻擊力%。約 40 抽齊四條、120 抽拉滿（平均）。",
+      "affixStandins": "攻擊力%、普攻傷害加成",
+      "affixPriority": [
+        "暴擊率",
+        "全技能等級",
+        "暴擊傷害",
+        "常規攻擊等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "暴擊率",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "常態堆到 60–70%+，開絕技淬火 +35% 貼近滿暴"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "淬火期強化普攻同戰技一齊食到"
+        },
+        {
+          "name": "暴擊傷害",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "火與燼絕技後再 +48% 暴擊傷害，雙暴一齊拉"
+        },
+        {
+          "name": "常規攻擊等級",
+          "value": "+1 → 滿 +3",
+          "why": "12 秒淬火主要靠強化普攻傾瀉，第四條補普攻等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "red-rose",
+      "nameZh": "紅薔薇",
+      "nameEn": "Red Rose",
+      "rarity": 5,
+      "element": "燃燒",
+      "identity": "救星",
+      "style": "戰技支援",
+      "status": "released",
+      "gearZh": "群花與命運",
+      "gearEn": "Flora and Fate",
+      "revelationZh": "紅舞鞋",
+      "revelationEn": "The Red Shoes",
+      "threshold": "絕技準備效率優先，之後攻擊力%。",
+      "altText": "2027-01-04 起限時劇目登場；行裝備選 比銀河更早的光 / 天生銀湯匙。群花與命運要隊中有其他燃燒隊友先發揮。",
+      "conflictNote": "",
+      "affixNote": "紅薔薇未正式登場，實測表未有佢；呢四條按支援池同攻擊掛鈎增益推，登場後更新檢查會核對。",
+      "affixStandins": "生命%、絕技等級",
+      "affixPriority": [
+        "攻擊力%",
+        "絕技準備效率",
+        "全技能等級",
+        "戰技等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "紅薔薇係少數需要攻擊力嘅輔助，增益跟攻擊掛鈎"
+        },
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "絕技回轉快，先跟得上灰姑娘爆發窗口"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "技能等級升，增益同傷害一齊升"
+        },
+        {
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "第四條補主要增益技能等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "cynthia-ii",
+      "nameZh": "馨西亞二世",
+      "nameEn": "Cynthia II",
+      "rarity": 5,
+      "element": "純化",
+      "identity": "證人",
+      "style": "戰場支援",
+      "status": "released",
+      "gearZh": "天生銀湯匙",
+      "gearEn": "Born With a Silver Spoon",
+      "revelationZh": "變蟲記",
+      "revelationEn": "The Metamorphosis",
+      "threshold": "天生銀湯匙自帶絕技準備效率 +18%，絕技後全隊攻擊力 +12%（50 秒）。",
+      "altText": "行裝備選 降靈的私語 / 比銀河更早的光。",
+      "conflictNote": "啟示有分歧：中文一覽／角色表係《變蟲記》，英文快速配裝表係 The Sword in Silvernia，暫以中文版為準，更新時會再核對。",
+      "affixNote": "支援角附記收益細（實測全隊唔夠 2%），主C 洗完先到佢。",
+      "affixStandins": "戰技等級、生命%",
+      "affixPriority": [
+        "絕技準備效率",
+        "全技能等級",
+        "攻擊力%",
+        "破勢傷害"
+      ],
+      "affixDetail": [
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "聚怪增傷絕技要密，充能排第一"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測傷害第一位，技能全升最穩"
+        },
+        {
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "補自身傷害同增益底數"
+        },
+        {
+          "name": "破勢傷害",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測傷害第二位；想更功能向可換戰技等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "tinsley",
+      "nameZh": "汀思黎",
+      "nameEn": "Tinsley",
+      "rarity": 5,
+      "element": "純化",
+      "identity": "護衛",
+      "style": "諧振壓制",
+      "status": "released",
+      "gearZh": "百年學術累積",
+      "gearEn": "Centuries of Wisdom",
+      "revelationZh": "聖騎士之歌",
+      "revelationEn": "Song of the Paladin",
+      "threshold": "百年學術累積疊滿 9 層精密計算後，破勢傷害 +24%（20 秒）。",
+      "altText": "行裝亦可配《城市的螺絲》（有攻略列為首選）；啟示備選《血海深仇》。",
+      "conflictNote": "",
+      "affixNote": "《聖騎士之歌》係破勢池，第五抽保底池冇諧振暴擊，要靠普通抽，平均約 60 抽齊四條、210 抽拉滿。中文攻略亦有全技能／破勢／技能等級／攻擊% 嘅功能向配法。",
+      "affixStandins": "攻擊力%、破勢傷害",
+      "affixPriority": [
+        "諧振暴擊",
+        "全技能等級",
+        "諧振暴擊倍率",
+        "戰技等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "諧振暴擊",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "汀思黎食諧振暴擊，唔係普通暴擊，唔好洗錯"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "鋼彈、炮擊、絕技一齊升"
+        },
+        {
+          "name": "諧振暴擊倍率",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "同諧振暴擊配對，比例約 1:2"
+        },
+        {
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "第四條補戰技等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "rex",
+      "nameZh": "雷可司",
+      "nameEn": "Rex",
+      "rarity": 5,
+      "element": "電激",
+      "identity": "英雄",
+      "style": "諧振輸出",
+      "status": "released",
+      "gearZh": "服務與保護",
+      "gearEn": "To Serve and Protect",
+      "revelationZh": "魔犬的詛咒",
+      "revelationEn": "The Cursed Hound",
+      "threshold": "諧振暴擊到 50% 先開到第二段諧振暴擊倍率 +28.8%；摩戈被動可幫全隊補 18%。",
+      "altText": "啟示亦有《雷霆之擊》講法；行裝備選 生命偽像 / 菁英主義。",
+      "conflictNote": "",
+      "affixNote": "推薦啟示《魔犬的詛咒》係諧振池；實測用《雷霆之擊》（破勢池）所以抽數較多，用魔犬會易啲齊。",
+      "affixStandins": "攻擊力%、戰技等級",
+      "affixPriority": [
+        "諧振暴擊",
+        "全技能等級",
+        "諧振暴擊倍率",
+        "常規攻擊等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "諧振暴擊",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "到 50% 開服務與保護第二段 +28.8% 諧振暴擊倍率"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "全技能一齊升"
+        },
+        {
+          "name": "諧振暴擊倍率",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "同諧振暴擊配對拉滿"
+        },
+        {
+          "name": "常規攻擊等級",
+          "value": "+1 → 滿 +3",
+          "why": "主力輸出嚟自普攻段，第四條補普攻等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "morgane",
+      "nameZh": "摩戈",
+      "nameEn": "Morgane",
+      "rarity": 5,
+      "element": "腐化",
+      "identity": "亡者",
+      "style": "諧振支援",
+      "status": "released",
+      "gearZh": "降靈的私語",
+      "gearEn": "Séance Whispers",
+      "revelationZh": "枯朽之屋的倒塌",
+      "revelationEn": "The Fall of the House of Rot",
+      "threshold": "降靈的私語要絕技準備效率 ≥125% 先啟動全隊諧振暴擊倍率增益。",
+      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。降靈的私語啱諧振隊（雷可司／阿芙／邊沁）。",
+      "conflictNote": "",
+      "affixNote": "",
+      "affixStandins": "生命%、絕技等級",
+      "affixPriority": [
+        "絕技準備效率",
+        "全技能等級",
+        "攻擊力%",
+        "破勢傷害"
+      ],
+      "affixDetail": [
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "降靈的私語要 125% 啟動，絕技回轉亦靠佢"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測傷害第一位"
+        },
+        {
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "補傷害底數"
+        },
+        {
+          "name": "破勢傷害",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測傷害第二位，幫隊伍破勢窗口打多啲"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "gratia",
+      "nameZh": "庫拉蒂",
+      "nameEn": "Gratia",
+      "rarity": 5,
+      "element": "凝結",
+      "identity": "護衛",
+      "style": "生存治療",
+      "status": "released",
+      "gearZh": "街頭泥土聯盟",
+      "gearEn": "City Grime Alliance",
+      "revelationZh": "再見，騎士時代",
+      "revelationEn": "Farewell, Chivalrous Age",
+      "threshold": "",
+      "altText": "行裝備選 侍從的準則 / 比銀河更早的光。",
+      "conflictNote": "",
+      "affixNote": "護盾跟生命上限掛鈎，生命% 排先過充能。",
+      "affixStandins": "戰技等級、破勢傷害",
+      "affixPriority": [
+        "生命%",
+        "全技能等級",
+        "絕技準備效率",
+        "絕技等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "生命%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "護盾跟生命上限掛鈎，生存排第一"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "盾同技能一齊升"
+        },
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "絕技盾回轉快啲"
+        },
+        {
+          "name": "絕技等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測第四位；中文攻略亦有戰技等級講法"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "cordelia",
+      "nameZh": "考狄萊",
+      "nameEn": "Cordelia",
+      "rarity": 4,
+      "element": "燃燒",
+      "identity": "亡者",
+      "style": "戰技壓制",
+      "status": "released",
+      "gearZh": "城市的螺絲",
+      "gearEn": "Cogs of the City",
+      "revelationZh": "奉承與真心",
+      "revelationEn": "Flattery and Honesty",
+      "threshold": "城市的螺絲擊破增勢 +220，壓制角本身 300，合共過 500 門檻開破勢傷害加成。",
+      "altText": "行裝備選 菁英主義 / Hey, Jack。",
+      "conflictNote": "",
+      "affixNote": "《奉承與真心》係破勢池，保底池冇暴擊，平均約 60 抽齊四條、210 抽拉滿；唔追求極限可以破勢傷害代替暴傷。",
+      "affixStandins": "攻擊力%、破勢傷害",
+      "affixPriority": [
+        "暴擊率",
+        "全技能等級",
+        "暴擊傷害",
+        "常規攻擊等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "暴擊率",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "壓制得嚟都有輸出，普通雙暴"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "全技能一齊升"
+        },
+        {
+          "name": "暴擊傷害",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "雙暴配對"
+        },
+        {
+          "name": "常規攻擊等級",
+          "value": "+1 → 滿 +3",
+          "why": "第四條補普攻等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "captain-kaboom",
+      "nameZh": "咯噔隊長",
+      "nameEn": "Captain Kaboom",
+      "rarity": 4,
+      "element": "輻射",
+      "identity": "救星",
+      "style": "戰技壓制",
+      "status": "released",
+      "gearZh": "城市的螺絲",
+      "gearEn": "Cogs of the City",
+      "revelationZh": "荒島生存記",
+      "revelationEn": "The Castaway's Tale",
+      "threshold": "同考狄萊：擊破增勢過 500 開加成，附記洗破勢傷害。",
+      "altText": "行裝備選 菁英主義 / Hey, Jack。",
+      "conflictNote": "",
+      "affixNote": "《荒島生存記》係破勢池，平均約 60 抽齊四條、210 抽拉滿。",
+      "affixStandins": "攻擊力%、破勢傷害",
+      "affixPriority": [
+        "全技能等級",
+        "暴擊率",
+        "暴擊傷害",
+        "常規攻擊等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測第一位，全技能一齊升"
+        },
+        {
+          "name": "暴擊率",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "普通雙暴之一"
+        },
+        {
+          "name": "暴擊傷害",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "雙暴配對"
+        },
+        {
+          "name": "常規攻擊等級",
+          "value": "+1 → 滿 +3",
+          "why": "第四條補普攻等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "alf",
+      "nameZh": "阿芙",
+      "nameEn": "Alf",
+      "rarity": 4,
+      "element": "燃燒",
+      "identity": "英雄",
+      "style": "諧振輸出",
+      "status": "released",
+      "gearZh": "生命偽像",
+      "gearEn": "Illusion of Life",
+      "revelationZh": "直到死亡將我們分離",
+      "revelationEn": "Till Death Do Us Part",
+      "threshold": "生命偽像疊 3 層諧振暴擊倍率，附記先補諧振暴擊。",
+      "altText": "行裝備選 服務與保護 / 菁英主義。",
+      "conflictNote": "",
+      "affixNote": "約 40 抽齊四條、120 抽拉滿（平均）。",
+      "affixStandins": "攻擊力%、常規攻擊等級",
+      "affixPriority": [
+        "諧振暴擊",
+        "全技能等級",
+        "諧振暴擊倍率",
+        "戰技等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "諧振暴擊",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "諧振輸出，洗諧振暴擊唔係普通暴擊"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "全技能一齊升"
+        },
+        {
+          "name": "諧振暴擊倍率",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "同諧振暴擊配對"
+        },
+        {
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "第四條補戰技等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "bentham",
+      "nameZh": "邊沁",
+      "nameEn": "Bentham",
+      "rarity": 4,
+      "element": "凝結",
+      "identity": "兇手",
+      "style": "諧振輸出",
+      "status": "released",
+      "gearZh": "生命偽像",
+      "gearEn": "Illusion of Life",
+      "revelationZh": "殺死汝愛",
+      "revelationEn": "Killing That Which You Love",
+      "threshold": "目標約 50% 諧振暴擊、179.6% 諧振暴擊倍率、124% 絕技準備效率（攻略面板參考）。",
+      "altText": "諧振暴擊堆到 50%+ 時可轉《服務與保護》；啟示備選《岩窟恩仇記》補諧振暴擊。",
+      "conflictNote": "",
+      "affixNote": "約 40 抽齊四條、120 抽拉滿（平均）。",
+      "affixStandins": "攻擊力%、暴擊率",
+      "affixPriority": [
+        "諧振暴擊",
+        "全技能等級",
+        "諧振暴擊倍率",
+        "常規攻擊等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "諧振暴擊",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "目標約 50% 諧振暴擊"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "全技能一齊升"
+        },
+        {
+          "name": "諧振暴擊倍率",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "目標約 179.6% 諧振暴擊倍率"
+        },
+        {
+          "name": "常規攻擊等級",
+          "value": "+1 → 滿 +3",
+          "why": "規則場域內長按普攻係主力，補普攻等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "argos",
+      "nameZh": "爾閣",
+      "nameEn": "Argos",
+      "rarity": 4,
+      "element": "凝結",
+      "identity": "證人",
+      "style": "戰場支援",
+      "status": "released",
+      "gearZh": "比銀河更早的光",
+      "gearEn": "The Pre-Argent Light",
+      "revelationZh": "豐草區的理髮師",
+      "revelationEn": "The Barber of Meadow",
+      "threshold": "絕技準備效率 ≥125% 先啟動全隊暴擊傷害增益；滿配副武器通常已過門檻。",
+      "altText": "行裝備選 天生銀湯匙 / 降靈的私語。比銀河更早的光啱暴擊隊（偵探／灰姑娘）。",
+      "conflictNote": "",
+      "affixNote": "",
+      "affixStandins": "生命%、攻擊力%",
+      "affixPriority": [
+        "絕技準備效率",
+        "全技能等級",
+        "破勢傷害",
+        "暴擊率"
+      ],
+      "affixDetail": [
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "比銀河更早的光要 125% 啟動全隊暴傷增益"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測傷害第一位"
+        },
+        {
+          "name": "破勢傷害",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測傷害第二位"
+        },
+        {
+          "name": "暴擊率",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "實測第三位，補自身暴擊"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "susan",
+      "nameZh": "梭閃",
+      "nameEn": "Susan",
+      "rarity": 4,
+      "element": "重力",
+      "identity": "護衛",
+      "style": "戰場支援",
+      "status": "released",
+      "gearZh": "比銀河更早的光",
+      "gearEn": "The Pre-Argent Light",
+      "revelationZh": "少年的煩惱",
+      "revelationEn": "Frustrations of Youth",
+      "threshold": "絕技準備效率 ≥125% 啟動比銀河更早的光全隊增益。",
+      "altText": "《神父與麵包賊》係階段計劃第 6 階段獎勵，唔係旅館自選；長遠刷《少年的煩惱》（秘密與低語 III 或以上）。行裝備選 天生銀湯匙 / 降靈的私語。",
+      "conflictNote": "",
+      "affixNote": "",
+      "affixStandins": "攻擊力%、生命%",
+      "affixPriority": [
+        "絕技準備效率",
+        "全技能等級",
+        "破勢傷害",
+        "暴擊率"
+      ],
+      "affixDetail": [
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "比銀河更早的光要 125% 啟動，梭閃切人密更要充能"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測傷害第一位"
+        },
+        {
+          "name": "破勢傷害",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測傷害第二位"
+        },
+        {
+          "name": "暴擊率",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "實測第三位"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "lorin",
+      "nameZh": "勞倫",
+      "nameEn": "Lorin",
+      "rarity": 4,
+      "element": "電激",
+      "identity": "護衛",
+      "style": "諧振壓制",
+      "status": "released",
+      "gearZh": "菁英主義",
+      "gearEn": "Elitism",
+      "revelationZh": "雷霆之擊",
+      "revelationEn": "Thunderous Strike",
+      "threshold": "菁英主義每次用技能疊破勢傷害 +12%（20 秒，最多 2 層）。",
+      "altText": "行裝備選 城市的螺絲 / Hey, Jack。",
+      "conflictNote": "",
+      "affixNote": "《雷霆之擊》係破勢池，平均約 60 抽齊四條、210 抽拉滿。",
+      "affixStandins": "攻擊力%、破勢傷害",
+      "affixPriority": [
+        "諧振暴擊",
+        "全技能等級",
+        "諧振暴擊倍率",
+        "戰技等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "諧振暴擊",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "勞倫食諧振暴擊"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "全技能一齊升"
+        },
+        {
+          "name": "諧振暴擊倍率",
+          "value": "+16.32% → 滿 +81.6%",
+          "why": "同諧振暴擊配對"
+        },
+        {
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "第四條補戰技等級"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "grimm",
+      "nameZh": "格林",
+      "nameEn": "Grimm",
+      "rarity": 4,
+      "element": "電激",
+      "identity": "證人",
+      "style": "戰場支援",
+      "status": "released",
+      "gearZh": "降靈的私語",
+      "gearEn": "Séance Whispers",
+      "revelationZh": "小辦事員之死",
+      "revelationEn": "Death of a Clerk",
+      "threshold": "絕技準備效率 ≥125% 啟動降靈的私語。",
+      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。",
+      "conflictNote": "",
+      "affixNote": "",
+      "affixStandins": "生命%、戰技等級",
+      "affixPriority": [
+        "絕技準備效率",
+        "全技能等級",
+        "攻擊力%",
+        "破勢傷害"
+      ],
+      "affixDetail": [
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "降靈的私語要 125% 啟動"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測傷害第一位"
+        },
+        {
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測第三位"
+        },
+        {
+          "name": "破勢傷害",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測傷害第二位"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "gucia",
+      "nameZh": "古科",
+      "nameEn": "Gucia",
+      "rarity": 4,
+      "element": "純化",
+      "identity": "救星",
+      "style": "諧振支援",
+      "status": "released",
+      "gearZh": "降靈的私語",
+      "gearEn": "Séance Whispers",
+      "revelationZh": "變蟲記",
+      "revelationEn": "The Metamorphosis",
+      "threshold": "絕技準備效率 ≥125% 啟動降靈的私語。",
+      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。",
+      "conflictNote": "",
+      "affixNote": "",
+      "affixStandins": "攻擊力%、生命%",
+      "affixPriority": [
+        "絕技準備效率",
+        "破勢傷害",
+        "全技能等級",
+        "暴擊率"
+      ],
+      "affixDetail": [
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "降靈的私語要 125% 啟動"
+        },
+        {
+          "name": "破勢傷害",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測傷害第一位"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測第二位"
+        },
+        {
+          "name": "暴擊率",
+          "value": "+8.16% → 滿 +40.8%",
+          "why": "實測第三位"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "skink",
+      "nameZh": "藍舌",
+      "nameEn": "Skink",
+      "rarity": 4,
+      "element": "輻射",
+      "identity": "兇手",
+      "style": "戰場支援",
+      "status": "released",
+      "gearZh": "降靈的私語",
+      "gearEn": "Séance Whispers",
+      "revelationZh": "卑鄙者的王冠",
+      "revelationEn": "Villainous Crown",
+      "threshold": "絕技準備效率 ≥125% 啟動降靈的私語。",
+      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。",
+      "conflictNote": "",
+      "affixNote": "",
+      "affixStandins": "生命%、戰技等級",
+      "affixPriority": [
+        "絕技準備效率",
+        "全技能等級",
+        "攻擊力%",
+        "破勢傷害"
+      ],
+      "affixDetail": [
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "降靈的私語要 125% 啟動"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測傷害第一位"
+        },
+        {
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測第三位"
+        },
+        {
+          "name": "破勢傷害",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測傷害第二位"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "feys",
+      "nameZh": "菲斯",
+      "nameEn": "Feys",
+      "rarity": 4,
+      "element": "重力",
+      "identity": "護衛",
+      "style": "生存治療",
+      "status": "released",
+      "gearZh": "侍從的準則",
+      "gearEn": "Retainer's Code",
+      "revelationZh": "鑽石項鍊",
+      "revelationEn": "Diamond Necklace",
+      "threshold": "",
+      "altText": "行裝備選 比銀河更早的光 / 天生銀湯匙。",
+      "conflictNote": "有攻略推《再見，騎士時代》+《天生銀湯匙》；快速配裝／一覽表係《鑽石項鍊》+《侍從的準則》，暫以後者為準。",
+      "affixNote": "護盾跟防禦掛鈎，防禦% 排先。",
+      "affixStandins": "破勢傷害、生命%",
+      "affixPriority": [
+        "防禦%",
+        "全技能等級",
+        "絕技準備效率",
+        "攻擊力%"
+      ],
+      "affixDetail": [
+        {
+          "name": "防禦%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "護盾跟防禦掛鈎，生存排第一"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "實測傷害第一位，技能全升"
+        },
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "絕技回轉"
+        },
+        {
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "實測第三位；想打傷害可換破勢傷害"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "firtho",
+      "nameZh": "法索",
+      "nameEn": "Firtho",
+      "rarity": 4,
+      "element": "輻射",
+      "identity": "護衛",
+      "style": "生存治療",
+      "status": "released",
+      "gearZh": "醫者的宣誓",
+      "gearEn": "Hippocratic Oath",
+      "revelationZh": "亡者歸途",
+      "revelationEn": "Return From the Underworld",
+      "threshold": "",
+      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。",
+      "conflictNote": "",
+      "affixNote": "治療跟生命上限掛鈎，生命% 排先。",
+      "affixStandins": "暴擊率、破勢傷害",
+      "affixPriority": [
+        "生命%",
+        "全技能等級",
+        "絕技準備效率",
+        "戰技等級"
+      ],
+      "affixDetail": [
+        {
+          "name": "生命%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "治療跟生命上限掛鈎"
+        },
+        {
+          "name": "全技能等級",
+          "value": "+1 → 滿 +3",
+          "why": "奶同技能一齊升"
+        },
+        {
+          "name": "絕技準備效率",
+          "value": "+10.2% → 滿 +51%",
+          "why": "絕技奶回轉快啲"
+        },
+        {
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "中文攻略四條之一；實測傷害向會揀暴擊率"
+        }
+      ],
+      "isPinned": false
+    },
+    {
+      "slug": "bansheng",
+      "nameZh": "絆生",
+      "nameEn": "Bansheng",
+      "rarity": 5,
+      "element": "重力",
+      "identity": "護衛",
+      "style": "風格未公布",
+      "status": "upcoming",
+      "gearZh": "",
+      "gearEn": "",
+      "revelationZh": "",
+      "revelationEn": "",
+      "threshold": "",
+      "altText": "2027-01-25「舊願與新雪」版本登場。行裝／啟示推薦未有可靠攻略，更新檢查會喺有資料時補上，唔會估。",
+      "conflictNote": "",
+      "affixNote": "未公布。",
+      "affixStandins": "",
+      "affixPriority": [],
+      "affixDetail": [],
+      "isPinned": false
+    }
+  ],
+  "versions": [
+    {
+      "id": 1,
+      "date": "2027-01-25",
+      "version": "舊願與新雪",
+      "title": "新版本：絆生登場",
+      "summary": "特殊版本「舊願與新雪」（1 月 25 日至 2 月 18 日），限定五星絆生・清道夫登場，作戰風格未公布。",
+      "charactersAffected": "絆生",
+      "buildImpact": "絆生行裝／啟示推薦待官方同攻略出咗先補；其餘角色暫未見配裝改動消息。",
+      "sourceUrl": "https://www.ludens.com.tw/silver-palace-characters/"
+    },
+    {
+      "id": 2,
+      "date": "2027-01-04",
+      "version": "1.0 下半",
+      "title": "紅薔薇限時劇目開啟",
+      "summary": "灰姑娘限時劇目到 1 月 4 日 11:59，之後換紅薔薇「血色聖像 枝頭的玫瑰」，同期動機《血洗禮之謎》。",
+      "charactersAffected": "紅薔薇、灰姑娘",
+      "buildImpact": "紅薔薇入隊後灰姑娘隊上限再升；紅薔薇配裝已列入名冊（群花與命運 + 紅舞鞋）。",
+      "sourceUrl": "https://www.ludens.com.tw/silver-palace-characters/"
+    },
+    {
+      "id": 6,
+      "date": "2026-12-31",
+      "version": "1.0",
+      "title": "12月31日問題修正與優化（追加補償）",
+      "summary": "官方12月31日更新：修正藍舌、摩戈、爾閣施放技能時反應釜能量充能異常，古科技能「超自然探索」命中多名敵人時充能異常，以及由咯噔隊長切換後登場角色奇襲技動作異常緩慢；攻擊眩暈中敵人可再次延長眩暈時間，切換角色後傷害計算與催化劑「蓮花瑪瑙」轉換亦已修正。補償反應釜晶體×100，另追加反應釜晶體×300及穩定劑×15。同期已知問題：部分由暴擊或擊敗敵人觸發的動機、啟示與催化劑效果，對特定角色的某些攻擊仍未觸發，待未來更新修正。",
+      "charactersAffected": "藍舌、摩戈、爾閣、古科、咯噔隊長",
+      "buildImpact": "屬錯誤修正而非平衡改動，現有名冊的行裝、啟示與終局附記詞條優先級無需因此更改；反應釜充能恢復正常後，相關角色毋須再為充能異常調整配裝。惟暴擊／擊殺觸發效果未觸發的已知問題未修好前，評估該類啟示或附記實戰收益時要保留。",
+      "sourceUrl": "https://silverpalace.elementagames.com/ja-jp/newsDetail?id=388"
+    },
+    {
+      "id": 3,
+      "date": "2026-12-31",
+      "version": "1.0.0.46",
+      "title": "1.0.0.46：暈眩時間延長啟用、摩戈能量調整",
+      "summary": "暈眩時間延長機制啟用；摩戈「觸碰真實」兩段攻擊嘅反應釜能量由 1.225／1.602 提高到 1.75／2.2885。",
+      "charactersAffected": "摩戈、全體壓制",
+      "buildImpact": "壓制位價值上升；摩戈充能更快，降靈的私語 + 絕技準備效率路線更順，配裝本身唔使換。",
+      "sourceUrl": "https://sp.csxylic.com/changelog/"
+    },
+    {
+      "id": 4,
+      "date": "2026-12-24",
+      "version": "1.0.0.41 前後",
+      "title": "12 月 24 日更新：角色技能調整",
+      "summary": "阿芙「零號霰彈」射擊範圍異常修正（對群下降）；法索反應釜能量快速充能修復；馨西亞二世「提球的歡躍」傷害結算／無敵機制調整；另有讀取同介面優化，補償反應釜晶體 ×100。",
+      "charactersAffected": "阿芙、法索、馨西亞二世",
+      "buildImpact": "三位角色行裝／啟示推薦暫未因此改變；阿芙對群弱咗，諧振隊要留意手法。",
+      "sourceUrl": "https://stargamebuy.com/%e3%80%8a%e7%99%bd%e9%8a%80%e4%b9%8e%e5%9f%8e%e3%80%8b12%e6%9c%8824%e6%97%a5%e7%89%88%e6%9c%ac%e6%9b%b4%e6%96%b0%ef%bc%9a%e8%ae%80%e5%8f%96%e5%84%aa%e5%8c%96%e3%80%81%e8%a7%92%e8%89%b2%e6%8a%80/"
+    },
+    {
+      "id": 5,
+      "date": "2026-12-14",
+      "version": "1.0",
+      "title": "1.0 全球公測開啟",
+      "summary": "公測啟示減負：重複 5 本升華滿（唔再係 15 本），內建 4 條附記詞條；40 級希爾伯特旅館可自選定向刷金色啟示。行裝 4 件套詞條固定，唔使賭副詞條。",
+      "charactersAffected": "全體（20 名角色）",
+      "buildImpact": "配裝核心就係揀啱行裝套 + 啟示，再洗附記（終局詞條）；名冊以 1.0 推薦為起點。",
+      "sourceUrl": "https://palahonpo.com/guide/silver-revelation/"
+    }
+  ],
+  "changes": [],
+  "lastChecked": "2027-01-01T16:46:20.654Z"
+}
