@@ -46,7 +46,13 @@
           "why": "文字攻略主流第四條；戰技等級係接近備選"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "鏡中你我之謎",
+      "motiveEn": "The Doppelganger Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬5★：攻擊+16%，奇襲後重力傷害+10%，技能傷害逐層疊加，貼合頻繁用技能。",
+      "motiveAlt": "無專屬：秩序與罰之謎（免費自選）＞彼得潘之謎＞雛鳥破殼之謎（4★）。",
+      "motiveImg": "assets/motive-detective.webp"
     },
     {
       "slug": "cinderella",
@@ -94,7 +100,13 @@
           "why": "12 秒淬火主要靠強化普攻傾瀉，第四條補普攻等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "石中流火之謎",
+      "motiveEn": "The Burning Stone Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬5★限定：暴擊率+24%，絕技即時疊滿燃燒傷害並加暴擊傷害，覆蓋爆發窗。",
+      "motiveAlt": "無抽：小紅帽之謎（奇物交換，冇暴擊率）；4★埋葬棺材之謎。",
+      "motiveImg": "assets/motive-cinderella.webp"
     },
     {
       "slug": "red-rose",
@@ -142,7 +154,13 @@
           "why": "第四條補主要增益技能等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "血洗禮之謎",
+      "motiveEn": "The Bloodbath Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬5★（1/4起，預覽）：攻擊+22%推向2,000上限，技能令全隊燃燒傷害+20%。",
+      "motiveAlt": "無抽：白雪公主之謎＞象牙塔之謎（4★）；舊攻略小大人之謎唔好跟。",
+      "motiveImg": "assets/motive-red-rose.webp"
     },
     {
       "slug": "cynthia-ii",
@@ -190,7 +208,13 @@
           "why": "實測傷害第二位；想更功能向可換戰技等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "午間夢之謎",
+      "motiveEn": "The Daydream Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬5★免費送：絕技充能+30%，絕技後全隊攻擊+10%，循環更密。",
+      "motiveAlt": "睡美人之謎接近但唔使買；4★表裡不一之謎／節日飲品之謎。",
+      "motiveImg": "assets/motive-cynthia-ii.webp"
     },
     {
       "slug": "tinsley",
@@ -238,7 +262,13 @@
           "why": "戰技破勢再補"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "隱密齒輪之謎",
+      "motiveEn": "The Unrecognised Gear Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬5★：破勢傷害+20%，蓄力再加，技能疊純化傷害，壓制同輸出兼備。",
+      "motiveAlt": "無自選：形式主義之謎（4★免費）；個人傷害可用灰姑娘之謎但冇破勢。",
+      "motiveImg": "assets/motive-tinsley.webp"
     },
     {
       "slug": "rex",
@@ -286,7 +316,13 @@
           "why": "主力輸出嚟自普攻段，第四條補普攻等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "秩序與罰之謎",
+      "motiveEn": "The Ordinance Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬5★：諧振暴擊+24%，奇襲後諧振暴擊傷害再加，幫衝50%門檻。",
+      "motiveAlt": "次選鏡中你我之謎；4★雛鳥破殼之謎（白銀失竊之謎暫無取得途徑）。",
+      "motiveImg": "assets/motive-rex.webp"
     },
     {
       "slug": "morgane",
@@ -334,7 +370,13 @@
           "why": "實測傷害第二位，幫隊伍破勢窗口打多啲"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "愛與死之謎",
+      "motiveEn": "The Love and Death Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬5★：絕技充能+30%，技能命中疊全隊攻擊，循環同增傷兼備。",
+      "motiveAlt": "無專屬：人魚公主之謎（商店換）近乎同級；4★繁榮之光之謎。",
+      "motiveImg": "assets/motive-morgane.webp"
     },
     {
       "slug": "gratia",
@@ -382,7 +424,13 @@
           "why": "實測第四位；中文攻略亦有戰技等級講法"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "騎士精神之謎",
+      "motiveEn": "The Chivalry Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬5★：生命+16%令盾更厚，上盾加全隊攻擊同充能。",
+      "motiveAlt": "疑似家族之謎（4★免費）差距好細，唔使急換專屬。",
+      "motiveImg": "assets/motive-gratia.webp"
     },
     {
       "slug": "cordelia",
@@ -430,7 +478,13 @@
           "why": "第四條補普攻等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "青春期之謎",
+      "motiveEn": "The Adolescence Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：攻擊+14%，耗體力疊燃燒傷害，騎電鋸自然疊滿。",
+      "motiveAlt": "輔助向：愛與死之謎／繁榮之光之謎（全隊增傷）。",
+      "motiveImg": "assets/motive-cordelia.webp"
     },
     {
       "slug": "captain-kaboom",
@@ -478,7 +532,13 @@
           "why": "第四條補普攻等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "小大人之謎",
+      "motiveEn": "The Would-Be Adult Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：破勢傷害+14%，蓄力疊輻射傷害，加快擊暈。",
+      "motiveAlt": "團隊向：白雪公主之謎／象牙塔之謎；開荒炮聲之謎（3★）。",
+      "motiveImg": "assets/motive-captain-kaboom.webp"
     },
     {
       "slug": "alf",
@@ -526,7 +586,13 @@
           "why": "第四條補戰技等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "求知欲之謎",
+      "motiveEn": "The Curiosity Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：攻擊+14%，技能後燃燒傷害+18%。",
+      "motiveAlt": "最強其實係5★秩序與罰之謎（諧振雙暴）；4★亦有白銀失竊之謎一派。",
+      "motiveImg": "assets/motive-alf.webp"
     },
     {
       "slug": "bentham",
@@ -574,7 +640,13 @@
           "why": "規則場域內長按普攻係主力，補普攻等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "辦公室之謎",
+      "motiveEn": "The Office Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：攻擊+14%，技能疊凝結傷害，配合連放兩次技能。",
+      "motiveAlt": "不朽皮囊之謎唔使疊層，收益接近，Icy Veins排第一。",
+      "motiveImg": "assets/motive-bentham.webp"
     },
     {
       "slug": "argos",
@@ -622,7 +694,13 @@
           "why": "實測第三位，補自身暴擊"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "假真心之謎",
+      "motiveEn": "The Duplicity Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：絕技充能+21%，絕技傷害疊全隊攻擊。",
+      "motiveAlt": "CritPick排5★睡美人之謎第一，假真心疊滿階先反超；午間夢之謎留俾馨西亞二世。",
+      "motiveImg": "assets/motive-argos.webp"
     },
     {
       "slug": "susan",
@@ -670,7 +748,13 @@
           "why": "實測第三位"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "無聲雨之謎",
+      "motiveEn": "The Silent Rain Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：絕技充能+21%，技能疊全隊重力傷害。",
+      "motiveAlt": "免費替代疑似家族之謎；各站一致首選無聲雨。",
+      "motiveImg": "assets/motive-susan.webp"
     },
     {
       "slug": "lorin",
@@ -718,7 +802,13 @@
           "why": "第四條補戰技等級"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "形式主義之謎",
+      "motiveEn": "The Formalism Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★免費：破勢傷害+14%，閃避後疊電激傷害。",
+      "motiveAlt": "當主輸出可用通行證命運交織之謎；隱密齒輪之謎破勢更高但其他效果用唔到。",
+      "motiveImg": "assets/motive-lorin.webp"
     },
     {
       "slug": "grimm",
@@ -766,7 +856,13 @@
           "why": "通用收益"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "閃光燈之謎",
+      "motiveEn": "The Flashbulb Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：絕技充能+21%，技能疊全隊電激傷害，啱電激隊。",
+      "motiveAlt": "CritPick首選通用5★睡美人之謎（泛用）；免費節日飲品之謎。",
+      "motiveImg": "assets/motive-grimm.webp"
     },
     {
       "slug": "gucia",
@@ -814,7 +910,13 @@
           "why": "通用收益"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "象牙塔之謎",
+      "motiveEn": "The Ivory Tower Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：絕技充能+21%，奇襲／技能疊全隊攻擊，觸發頻密。",
+      "motiveAlt": "CritPick首選通用5★白雪公主之謎；戰令空盔甲之謎。",
+      "motiveImg": "assets/motive-gucia.webp"
     },
     {
       "slug": "skink",
@@ -862,7 +964,13 @@
           "why": "通用收益"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "異鱗漂泊之謎",
+      "motiveEn": "The Scaled Sojourner Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：絕技充能+21%，絕技後全隊輻射傷害+6%，輻射隊核心。",
+      "motiveAlt": "冇咯噔隊長時，機械造物之謎（全隊攻擊）反而較好。",
+      "motiveImg": "assets/motive-skink.webp"
     },
     {
       "slug": "feys",
@@ -910,7 +1018,13 @@
           "why": "護盾跟戰技等級掛鈎，取代攻擊力%"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "小聰明之謎",
+      "motiveEn": "The Clever Tricks Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：防禦+14%令盾更厚，入戰加全隊充能，上盾加全隊攻擊。",
+      "motiveAlt": "CritPick首選免費疑似家族之謎；5★騎士精神之謎。",
+      "motiveImg": "assets/motive-feys.webp"
     },
     {
       "slug": "firtho",
@@ -958,7 +1072,13 @@
           "why": "中文攻略四條之一；實測傷害向會揀暴擊率"
         }
       ],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "心跳率之謎",
+      "motiveEn": "The Heart Rate Mystery",
+      "motiveExclusive": true,
+      "motiveWhy": "專屬4★：生命+14%，治療疊全隊攻擊同充能，契合持續治療。",
+      "motiveAlt": "免費疑似家族之謎；5★騎士精神之謎。各站一致首選。",
+      "motiveImg": "assets/motive-firtho.webp"
     },
     {
       "slug": "bansheng",
@@ -980,7 +1100,13 @@
       "affixStandins": "",
       "affixPriority": [],
       "affixDetail": [],
-      "isPinned": false
+      "isPinned": false,
+      "motiveZh": "",
+      "motiveEn": "",
+      "motiveExclusive": false,
+      "motiveWhy": "",
+      "motiveAlt": "",
+      "motiveImg": ""
     }
   ],
   "versions": [
