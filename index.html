@@ -9,8 +9,7 @@
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.55;min-height:100vh}
 body::before{content:"";position:fixed;inset:0;z-index:-2;background-image:var(--pickup-bg);background-size:cover;background-position:center 22%;background-repeat:no-repeat;transform:scale(1.04);transition:opacity .8s ease}
 body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,16,.38) 0%,rgba(8,10,16,.72) 42%,rgba(8,10,16,.94) 78%,#080a10 100%),radial-gradient(900px 520px at 80% -10%,rgba(42,51,80,.35),transparent)}
-.hero{display:block;width:100%;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;margin-top:14px;border-radius:16px;overflow:hidden;border:1px solid rgba(232,160,76,.45);position:relative;box-shadow:0 12px 36px rgba(0,0,0,.45);background:linear-gradient(135deg,#2a3350 0%,#171c2a 55%,#0d1018 100%);min-height:220px}
-.hero img{display:block;width:100%;height:clamp(220px,38vh,340px);object-fit:cover;object-position:center 28%;opacity:1;visibility:visible;position:relative;z-index:0;background:linear-gradient(135deg,#2a3350,#171c2a)}
+.hero{display:block;width:100%;padding:0;cursor:pointer;text-align:left;font:inherit;color:inherit;margin-top:14px;border-radius:16px;overflow:hidden;border:1px solid rgba(232,160,76,.45);position:relative;box-shadow:0 12px 36px rgba(0,0,0,.45);background-color:#171c2a;background-image:url(assets/bg-cinderella-hero.jpg);background-size:cover;background-position:center 20%;background-repeat:no-repeat;min-height:340px}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,10,16,.55) 100%);pointer-events:none}
 .hero:hover{border-color:var(--accent)}
 .hero:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
@@ -24,8 +23,7 @@ body::before{background-position:50% 16%;background-size:auto 72vh;transform:non
 body::after{background:linear-gradient(180deg,rgba(8,10,16,.10) 0%,rgba(8,10,16,.34) 30%,rgba(8,10,16,.82) 62%,#080a10 100%)}
 header{padding:20px 16px 10px}
 header .sub{color:#dde4f2}
-.hero{margin-top:12px;border-radius:14px}
-.hero{background:#e8e2d8}.hero img{height:min(480px,68vh);object-fit:cover;object-position:center 14%}
+.hero{margin-top:12px;border-radius:14px;background-image:url(assets/stand-cinderella.jpg);background-position:center 14%;min-height:480px}
 .pickup{background:rgba(10,12,20,.72)}
 }
 .pickup{display:inline-flex;gap:8px;align-items:center;margin-top:10px;padding:6px 14px;border:1px solid rgba(232,160,76,.65);border-radius:999px;background:rgba(10,12,20,.55);backdrop-filter:blur(6px);color:#ffd9a8;font-size:14px}
@@ -56,7 +54,7 @@ th{color:var(--accent);white-space:nowrap}.note{color:var(--muted);font-size:14p
 <header><h1><span class="mag">🔍</span> 白銀之城角色行裝同啟示</h1>
 <p class="sub">每個角色行裝、啟示、四條終局詞條，連版本改動。攻略有分歧嘅地方會標明，未公布嘅唔估。</p>
 <p class="sub" id="checked"></p><p class="pickup" id="pickup" hidden></p>
-<button type="button" class="hero" id="hero" data-slug="cinderella" aria-label="撳入去睇灰姑娘嘅行裝同啟示"><picture><source id="heroStand" media="(max-width:640px)" type="image/jpeg" srcset="assets/stand-cinderella.jpg"><source id="heroWebp" media="(min-width:641px)" type="image/jpeg" srcset="assets/bg-cinderella-hero.jpg"><img id="heroImg" src="assets/bg-cinderella-hero.jpg" alt="灰姑娘當前 UP 大圖" loading="eager" fetchpriority="high" decoding="async"></picture><span class="hero-cta" id="heroCta">撳入去睇行裝同啟示 →</span></button></header>
+<button type="button" class="hero" id="hero" data-slug="cinderella" aria-label="撳入去睇灰姑娘嘅行裝同啟示"><span class="hero-cta" id="heroCta">撳入去睇行裝同啟示 →</span></button></header>
 <main>
 <nav><button class="tab on" data-v="roster">角色名冊</button><button class="tab" data-v="affix">終局詞條總覽</button><button class="tab" data-v="versions">版本改動</button></nav>
 <section id="v-roster"><input type="search" id="q" placeholder="搜尋角色／行裝／啟示／詞條…" aria-label="搜尋">
@@ -77,16 +75,15 @@ document.documentElement.style.setProperty("--pickup-bg",`url("${pk.bg}")`);
 const el=document.getElementById("pickup");el.hidden=false;
 const end=pk.ends?`｜至 ${new Date(pk.ends).toLocaleString("zh-HK",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})}`:"";
 el.textContent=`✦ 當前 UP：${pk.nameZh}（${pk.nameEn}）${end}`;
-const hero=document.getElementById("hero"),img=document.getElementById("heroImg");
-const heroJpg=pk.heroJpg||(pk.hero||pk.bg).replace(/\.webp$/,".jpg");
-img.onerror=()=>{const fb=pk.bg.replace(/\.webp$/,".jpg");if(img.dataset.fbk!==fb){img.dataset.fbk=fb;img.src=fb;}};
-if(!img.src.endsWith(heroJpg))img.src=heroJpg;
-const webp=document.getElementById("heroWebp");
-if(webp&&heroJpg&&!webp.srcset.endsWith(heroJpg))webp.srcset=heroJpg;
-const stand=document.getElementById("heroStand");
+const hero=document.getElementById("hero");
+const heroJpg=pk.heroJpg||(pk.hero||pk.bg||"").replace(/\.webp$/,".jpg");
 const standJpg=pk.standJpg||(pk.stand||"").replace(/\.webp$/,".jpg");
-if(stand&&standJpg&&!stand.srcset.endsWith(standJpg))stand.srcset=standJpg;
-img.alt=`${pk.nameZh}當前 UP 大圖`;hero.hidden=false;hero.dataset.slug=pk.slug;hero.setAttribute("aria-label",`撳入去睇${pk.nameZh}嘅行裝同啟示`);const cta=document.getElementById("heroCta");if(cta)cta.textContent=`撳入去睇${pk.nameZh}行裝同啟示 →`;}
+const mobile=window.matchMedia("(max-width:640px)").matches;
+const bg=(mobile&&standJpg)?standJpg:heroJpg;
+if(bg)hero.style.backgroundImage=`url("${bg}")`;
+hero.hidden=false;hero.dataset.slug=pk.slug;hero.setAttribute("aria-label",`撳入去睇${pk.nameZh}嘅行裝同啟示`);const cta=document.getElementById("heroCta");if(cta)cta.textContent=`撳入去睇${pk.nameZh}行裝同啟示 →`;}
+let heroResizeTimer=null;
+window.addEventListener("resize",()=>{clearTimeout(heroResizeTimer);heroResizeTimer=setTimeout(()=>{if(DATA)applyPickup();},150);});
 async function load(){const r=await fetch("data.json");DATA=await r.json();applyPickup();
 document.getElementById("checked").textContent="上次檢查更新："+new Date(DATA.lastChecked).toLocaleString("zh-HK")+"｜角色 "+DATA.characters.length+" 名";
 renderGrid("");renderAffix();renderVersions();if(pendingPickup){pendingPickup=false;openPickup();}}
