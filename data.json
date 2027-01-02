@@ -11,39 +11,39 @@
       "status": "released",
       "gearZh": "天授君權",
       "gearEn": "Queen's Divine Right",
-      "revelationZh": "莫戈街慘案",
-      "revelationEn": "The Murders in Morgue Street",
+      "revelationZh": "最後一葉",
+      "revelationEn": "The Last Leaf",
       "threshold": "天授君權：暴擊率過 50% 先開到奇襲後 +12% 傷害（16 秒），係成套嘅門檻。",
-      "altText": "啟示備選：《最後一葉》——有中文攻略列為首選，附記建議暴擊率、暴擊傷害、全技能等級、攻擊力%/技能等級；行裝備選 The Hunter and the Hunted / 火與燼。",
-      "conflictNote": "啟示首選有分歧：快速配裝／一覽表係《莫戈街慘案》，部分中文攻略推《最後一葉》；英文表稱《最後一葉》附記池唔同，中文攻略則建議喺佢身上洗暴擊率／暴擊傷害，揀之前先喺遊戲內確認附記池。",
+      "altText": "啟示備選：《莫戈街慘案》（舊快速配裝／一覽表首選）；行裝備選 The Hunter and the Hunted / 火與燼。",
+      "conflictNote": "啟示首選已轉向《最後一葉》（CritPick 2026-12-23、SilverPalaceMeta 2027-01-01 等文字攻略）；《莫戈街慘案》係較舊快速表首選，仍可用。洗之前喺遊戲內確認附記池。",
       "affixNote": "實測用《最後一葉》（暴擊池）；用《莫戈街慘案》同屬暴擊池，四條一樣。約 40 抽齊四條、120 抽拉滿（平均）。",
-      "affixStandins": "攻擊力%、戰技傷害加成（未齊四條前先留住）",
+      "affixStandins": "戰技等級、戰技傷害加成",
       "affixPriority": [
         "暴擊率",
         "全技能等級",
         "暴擊傷害",
-        "戰技等級"
+        "攻擊力%"
       ],
       "affixDetail": [
         {
           "name": "暴擊率",
           "value": "+8.16% → 滿 +40.8%",
-          "why": "第一優先：過 50% 先開天授君權奇襲後 +12% 傷害，係成套門檻"
+          "why": "第一優先：過 50% 先開天授君權奇襲後 +12% 傷害"
         },
         {
           "name": "全技能等級",
           "value": "+1 → 滿 +3",
-          "why": "普攻、戰技、絕技、奇襲一齊升，偵探每個技能都有份輸出"
+          "why": "普攻、戰技、絕技、奇襲一齊升"
         },
         {
           "name": "暴擊傷害",
           "value": "+16.32% → 滿 +81.6%",
-          "why": "同暴擊率配成雙暴，比例約 1:2 最抵"
+          "why": "同暴擊率配成雙暴"
         },
         {
-          "name": "戰技等級",
-          "value": "+1 → 滿 +3",
-          "why": "主力傷害嚟自戰技，第四條補戰技等級"
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "文字攻略主流第四條；戰技等級係接近備選"
         }
       ],
       "isPinned": false
@@ -63,7 +63,7 @@
       "revelationEn": "Cinderella",
       "threshold": "常態暴擊率堆到 60–70%+，開絕技「淬火」再 +35%，實戰貼近滿暴；火與燼絕技後暴擊傷害 +48%（20 秒）。",
       "altText": "啟示次選：《怒海白影》（缺充能／長線時）；行裝備選 The Hunter and the Hunted / 天授君權。專屬動機《石中流火之謎》。",
-      "conflictNote": "",
+      "conflictNote": "第四條有分歧：新中文攻略用常規攻擊等級，部分英文攻略用攻擊力%；暴擊溢出時換攻擊力%。",
       "affixNote": "暴擊率過 100% 就溢出，嗰陣把暴擊率換攻擊力%。約 40 抽齊四條、120 抽拉滿（平均）。",
       "affixStandins": "攻擊力%、普攻傷害加成",
       "affixPriority": [
@@ -111,7 +111,7 @@
       "revelationEn": "The Red Shoes",
       "threshold": "絕技準備效率優先，之後攻擊力%。",
       "altText": "2027-01-04 起限時劇目登場；行裝備選 比銀河更早的光 / 天生銀湯匙。群花與命運要隊中有其他燃燒隊友先發揮。",
-      "conflictNote": "",
+      "conflictNote": "2027-01-04 登場前嘅預覽配裝（文字攻略預測），登場後要實測覆核；比銀河更早的光係非燃燒隊／充能達標時備選，舊 beta 攻略推嗰套唔好跟。",
       "affixNote": "紅薔薇未正式登場，實測表未有佢；呢四條按支援池同攻擊掛鈎增益推，登場後更新檢查會核對。",
       "affixStandins": "生命%、絕技等級",
       "affixPriority": [
@@ -159,7 +159,7 @@
       "revelationEn": "The Metamorphosis",
       "threshold": "天生銀湯匙自帶絕技準備效率 +18%，絕技後全隊攻擊力 +12%（50 秒）。",
       "altText": "行裝備選 降靈的私語 / 比銀河更早的光。",
-      "conflictNote": "啟示有分歧：中文一覽／角色表係《變蟲記》，英文快速配裝表係 The Sword in Silvernia，暫以中文版為準，更新時會再核對。",
+      "conflictNote": "啟示首選《變蟲記》；《銀中劍》係純化隊／遊戲內推薦備選。附記第四條破勢傷害同絕技等級兩派都有。",
       "affixNote": "支援角附記收益細（實測全隊唔夠 2%），主C 洗完先到佢。",
       "affixStandins": "戰技等級、生命%",
       "affixPriority": [
@@ -206,36 +206,36 @@
       "revelationZh": "聖騎士之歌",
       "revelationEn": "Song of the Paladin",
       "threshold": "百年學術累積疊滿 9 層精密計算後，破勢傷害 +24%（20 秒）。",
-      "altText": "行裝亦可配《城市的螺絲》（有攻略列為首選）；啟示備選《血海深仇》。",
+      "altText": "行裝備選《城市的螺絲》（較舊攻略列首選）；啟示備選《血海深仇》。諧振隊可改洗諧振暴擊／諧振暴擊倍率／攻擊力%／全技能等級。",
       "conflictNote": "",
-      "affixNote": "《聖騎士之歌》係破勢池，第五抽保底池冇諧振暴擊，要靠普通抽，平均約 60 抽齊四條、210 抽拉滿。中文攻略亦有全技能／破勢／技能等級／攻擊% 嘅功能向配法。",
-      "affixStandins": "攻擊力%、破勢傷害",
+      "affixNote": "通用破勢向四條；諧振隊先換諧振雙暴版本。",
+      "affixStandins": "諧振暴擊、諧振暴擊倍率（諧振隊）",
       "affixPriority": [
-        "諧振暴擊",
         "全技能等級",
-        "諧振暴擊倍率",
+        "破勢傷害",
+        "攻擊力%",
         "戰技等級"
       ],
       "affixDetail": [
         {
-          "name": "諧振暴擊",
-          "value": "+8.16% → 滿 +40.8%",
-          "why": "汀思黎食諧振暴擊，唔係普通暴擊，唔好洗錯"
-        },
-        {
           "name": "全技能等級",
           "value": "+1 → 滿 +3",
-          "why": "鋼彈、炮擊、絕技一齊升"
+          "why": "通用破勢向首選（TLND、SilverPalaceMeta 2027-01-01）"
         },
         {
-          "name": "諧振暴擊倍率",
-          "value": "+16.32% → 滿 +81.6%",
-          "why": "同諧振暴擊配對，比例約 1:2"
+          "name": "破勢傷害",
+          "value": "+6.8% → 滿 +34%",
+          "why": "壓制職責核心"
+        },
+        {
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "通用收益，諧振隊亦用"
         },
         {
           "name": "戰技等級",
           "value": "+1 → 滿 +3",
-          "why": "第四條補戰技等級"
+          "why": "戰技破勢再補"
         }
       ],
       "isPinned": false
@@ -255,7 +255,7 @@
       "revelationEn": "The Cursed Hound",
       "threshold": "諧振暴擊到 50% 先開到第二段諧振暴擊倍率 +28.8%；摩戈被動可幫全隊補 18%。",
       "altText": "啟示亦有《雷霆之擊》講法；行裝備選 生命偽像 / 菁英主義。",
-      "conflictNote": "",
+      "conflictNote": "啟示有分歧：《魔犬的詛咒》多數派首選；Icy Veins 2026-12-28 計算版同部分新攻略列《雷霆之擊》首選。附記第四條常規攻擊等級／戰技等級／攻擊力%收益接近。",
       "affixNote": "推薦啟示《魔犬的詛咒》係諧振池；實測用《雷霆之擊》（破勢池）所以抽數較多，用魔犬會易啲齊。",
       "affixStandins": "攻擊力%、戰技等級",
       "affixPriority": [
@@ -302,8 +302,8 @@
       "revelationZh": "枯朽之屋的倒塌",
       "revelationEn": "The Fall of the House of Rot",
       "threshold": "降靈的私語要絕技準備效率 ≥125% 先啟動全隊諧振暴擊倍率增益。",
-      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。降靈的私語啱諧振隊（雷可司／阿芙／邊沁）。",
-      "conflictNote": "",
+      "altText": "降靈的私語係諧振隊首選（要絕技準備效率 125%）；通用隊可轉天生銀湯匙。行裝備選亦有比銀河更早的光。",
+      "conflictNote": "附記第四條破勢傷害屬傷害向；支援向攻略用絕技等級。",
       "affixNote": "",
       "affixStandins": "生命%、絕技等級",
       "affixPriority": [
@@ -350,8 +350,8 @@
       "revelationZh": "再見，騎士時代",
       "revelationEn": "Farewell, Chivalrous Age",
       "threshold": "",
-      "altText": "行裝備選 侍從的準則 / 比銀河更早的光。",
-      "conflictNote": "",
+      "altText": "行裝備選侍從的準則（另一派首選，奇襲接護盾觸發）/ 比銀河更早的光。啟示備選《豐草區的理髮師》（熟練向，靠絕技離場疊全隊攻擊力）。",
+      "conflictNote": "附記絕技準備效率同生命%先後可互換；第四條功能向用防禦%，傷害向用絕技等級。",
       "affixNote": "護盾跟生命上限掛鈎，生命% 排先過充能。",
       "affixStandins": "戰技等級、破勢傷害",
       "affixPriority": [
@@ -399,9 +399,9 @@
       "revelationEn": "Flattery and Honesty",
       "threshold": "城市的螺絲擊破增勢 +220，壓制角本身 300，合共過 500 門檻開破勢傷害加成。",
       "altText": "行裝備選 菁英主義 / Hey, Jack。",
-      "conflictNote": "",
+      "conflictNote": "附記四條係自身傷害向；壓制優先攻略將破勢傷害放入四條（取代常規攻擊等級），先破勢揀嗰版。",
       "affixNote": "《奉承與真心》係破勢池，保底池冇暴擊，平均約 60 抽齊四條、210 抽拉滿；唔追求極限可以破勢傷害代替暴傷。",
-      "affixStandins": "攻擊力%、破勢傷害",
+      "affixStandins": "破勢傷害（壓制優先時入四條）、攻擊力%",
       "affixPriority": [
         "暴擊率",
         "全技能等級",
@@ -447,9 +447,9 @@
       "revelationEn": "The Castaway's Tale",
       "threshold": "同考狄萊：擊破增勢過 500 開加成，附記洗破勢傷害。",
       "altText": "行裝備選 菁英主義 / Hey, Jack。",
-      "conflictNote": "",
+      "conflictNote": "附記四條係自身傷害向；壓制優先攻略將破勢傷害放入四條（取代常規攻擊等級），先破勢揀嗰版。",
       "affixNote": "《荒島生存記》係破勢池，平均約 60 抽齊四條、210 抽拉滿。",
-      "affixStandins": "攻擊力%、破勢傷害",
+      "affixStandins": "破勢傷害（壓制優先時入四條）、攻擊力%",
       "affixPriority": [
         "全技能等級",
         "暴擊率",
@@ -494,7 +494,7 @@
       "revelationZh": "直到死亡將我們分離",
       "revelationEn": "Till Death Do Us Part",
       "threshold": "生命偽像疊 3 層諧振暴擊倍率，附記先補諧振暴擊。",
-      "altText": "行裝備選 服務與保護 / 菁英主義。",
+      "altText": "行裝備選 服務與保護 / 菁英主義。 啟示備選《岩窟恩仇記》（Gamerch 2026-12-29 列首選，奇襲補彈＋諧振暴擊）。",
       "conflictNote": "",
       "affixNote": "約 40 抽齊四條、120 抽拉滿（平均）。",
       "affixStandins": "攻擊力%、常規攻擊等級",
@@ -585,13 +585,13 @@
       "identity": "證人",
       "style": "戰場支援",
       "status": "released",
-      "gearZh": "比銀河更早的光",
-      "gearEn": "The Pre-Argent Light",
+      "gearZh": "天生銀湯匙",
+      "gearEn": "Born With a Silver Spoon",
       "revelationZh": "豐草區的理髮師",
       "revelationEn": "The Barber of Meadow",
-      "threshold": "絕技準備效率 ≥125% 先啟動全隊暴擊傷害增益；滿配副武器通常已過門檻。",
-      "altText": "行裝備選 天生銀湯匙 / 降靈的私語。比銀河更早的光啱暴擊隊（偵探／灰姑娘）。",
-      "conflictNote": "",
+      "threshold": "天生銀湯匙係預設（全隊攻擊力，同套唔疊加）；隊友已穿銀湯匙先換比銀河更早的光／降靈的私語，嗰兩套要絕技準備效率 ≥125%。",
+      "altText": "行裝備選比銀河更早的光（暴擊隊／隊友已穿銀湯匙）/ 降靈的私語（諧振隊）。 配邊沁時啟示可考慮《人間悲劇》。",
+      "conflictNote": "舊快速配裝將比銀河更早的光列首選；2026-12-29 後多數文字攻略以天生銀湯匙為預設。附記後三條屬傷害向，生命%／攻擊力%係功能向替代。",
       "affixNote": "",
       "affixStandins": "生命%、攻擊力%",
       "affixPriority": [
@@ -633,13 +633,13 @@
       "identity": "護衛",
       "style": "戰場支援",
       "status": "released",
-      "gearZh": "比銀河更早的光",
-      "gearEn": "The Pre-Argent Light",
+      "gearZh": "天生銀湯匙",
+      "gearEn": "Born With a Silver Spoon",
       "revelationZh": "少年的煩惱",
       "revelationEn": "Frustrations of Youth",
-      "threshold": "絕技準備效率 ≥125% 啟動比銀河更早的光全隊增益。",
-      "altText": "《神父與麵包賊》係階段計劃第 6 階段獎勵，唔係旅館自選；長遠刷《少年的煩惱》（秘密與低語 III 或以上）。行裝備選 天生銀湯匙 / 降靈的私語。",
-      "conflictNote": "",
+      "threshold": "天生銀湯匙係預設（全隊攻擊力，同套唔疊加）；隊友已穿銀湯匙先換比銀河更早的光／降靈的私語，嗰兩套要絕技準備效率 ≥125%。",
+      "altText": "行裝備選比銀河更早的光（暴擊隊／隊友已穿銀湯匙）/ 降靈的私語（諧振隊）。 《神父與麵包賊》係階段計劃獎勵唔係旅館自選；少數攻略推《最後一葉》走暴傷向。",
+      "conflictNote": "舊快速配裝將比銀河更早的光列首選；2026-12-29 後多數文字攻略以天生銀湯匙為預設。附記後三條屬傷害向，生命%／攻擊力%係功能向替代，梭閃攻擊力%尤其重要（增益跟自身攻擊掛鈎）。",
       "affixNote": "",
       "affixStandins": "攻擊力%、生命%",
       "affixPriority": [
@@ -687,7 +687,7 @@
       "revelationEn": "Thunderous Strike",
       "threshold": "菁英主義每次用技能疊破勢傷害 +12%（20 秒，最多 2 層）。",
       "altText": "行裝備選 城市的螺絲 / Hey, Jack。",
-      "conflictNote": "",
+      "conflictNote": "附記四條係傷害向實測版；破勢功能向攻略以破勢傷害優先，其後攻擊力%／諧振雙暴。日文攻略行裝傾向城市的螺絲。",
       "affixNote": "《雷霆之擊》係破勢池，平均約 60 抽齊四條、210 抽拉滿。",
       "affixStandins": "攻擊力%、破勢傷害",
       "affixPriority": [
@@ -734,36 +734,36 @@
       "revelationZh": "小辦事員之死",
       "revelationEn": "Death of a Clerk",
       "threshold": "絕技準備效率 ≥125% 啟動降靈的私語。",
-      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。",
+      "altText": "降靈的私語啱諧振隊／隊友已穿天生銀湯匙時；通用預設可轉天生銀湯匙（同套唔疊加）。行裝備選亦有比銀河更早的光。",
       "conflictNote": "",
       "affixNote": "",
       "affixStandins": "生命%、戰技等級",
       "affixPriority": [
         "絕技準備效率",
         "全技能等級",
-        "攻擊力%",
-        "破勢傷害"
+        "戰技等級",
+        "攻擊力%"
       ],
       "affixDetail": [
         {
           "name": "絕技準備效率",
           "value": "+10.2% → 滿 +51%",
-          "why": "降靈的私語要 125% 啟動"
+          "why": "支援核心，先堆充能"
         },
         {
           "name": "全技能等級",
           "value": "+1 → 滿 +3",
-          "why": "實測傷害第一位"
+          "why": "全技能一齊升"
+        },
+        {
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "文字攻略共識，取代不在保底池嘅破勢傷害"
         },
         {
           "name": "攻擊力%",
           "value": "+6.8% → 滿 +34%",
-          "why": "實測第三位"
-        },
-        {
-          "name": "破勢傷害",
-          "value": "+6.8% → 滿 +34%",
-          "why": "實測傷害第二位"
+          "why": "通用收益"
         }
       ],
       "isPinned": false
@@ -782,36 +782,36 @@
       "revelationZh": "變蟲記",
       "revelationEn": "The Metamorphosis",
       "threshold": "絕技準備效率 ≥125% 啟動降靈的私語。",
-      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。",
+      "altText": "降靈的私語啱諧振隊／隊友已穿天生銀湯匙時；通用預設可轉天生銀湯匙（同套唔疊加）。行裝備選亦有比銀河更早的光。",
       "conflictNote": "",
       "affixNote": "",
       "affixStandins": "攻擊力%、生命%",
       "affixPriority": [
         "絕技準備效率",
-        "破勢傷害",
         "全技能等級",
-        "暴擊率"
+        "絕技等級",
+        "攻擊力%"
       ],
       "affixDetail": [
         {
           "name": "絕技準備效率",
           "value": "+10.2% → 滿 +51%",
-          "why": "降靈的私語要 125% 啟動"
-        },
-        {
-          "name": "破勢傷害",
-          "value": "+6.8% → 滿 +34%",
-          "why": "實測傷害第一位"
+          "why": "支援核心，先堆充能"
         },
         {
           "name": "全技能等級",
           "value": "+1 → 滿 +3",
-          "why": "實測第二位"
+          "why": "全技能一齊升"
         },
         {
-          "name": "暴擊率",
-          "value": "+8.16% → 滿 +40.8%",
-          "why": "實測第三位"
+          "name": "絕技等級",
+          "value": "+1 → 滿 +3",
+          "why": "文字攻略共識；破勢傷害／暴擊率不在《變蟲記》保底池"
+        },
+        {
+          "name": "攻擊力%",
+          "value": "+6.8% → 滿 +34%",
+          "why": "通用收益"
         }
       ],
       "isPinned": false
@@ -830,36 +830,36 @@
       "revelationZh": "卑鄙者的王冠",
       "revelationEn": "Villainous Crown",
       "threshold": "絕技準備效率 ≥125% 啟動降靈的私語。",
-      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。",
+      "altText": "降靈的私語啱諧振隊／隊友已穿天生銀湯匙時；通用預設可轉天生銀湯匙（同套唔疊加）。行裝備選亦有比銀河更早的光。",
       "conflictNote": "",
       "affixNote": "",
       "affixStandins": "生命%、戰技等級",
       "affixPriority": [
         "絕技準備效率",
         "全技能等級",
-        "攻擊力%",
-        "破勢傷害"
+        "戰技等級",
+        "攻擊力%"
       ],
       "affixDetail": [
         {
           "name": "絕技準備效率",
           "value": "+10.2% → 滿 +51%",
-          "why": "降靈的私語要 125% 啟動"
+          "why": "支援核心，先堆充能"
         },
         {
           "name": "全技能等級",
           "value": "+1 → 滿 +3",
-          "why": "實測傷害第一位"
+          "why": "全技能一齊升"
+        },
+        {
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "文字攻略共識，取代不在保底池嘅破勢傷害"
         },
         {
           "name": "攻擊力%",
           "value": "+6.8% → 滿 +34%",
-          "why": "實測第三位"
-        },
-        {
-          "name": "破勢傷害",
-          "value": "+6.8% → 滿 +34%",
-          "why": "實測傷害第二位"
+          "why": "通用收益"
         }
       ],
       "isPinned": false
@@ -879,35 +879,35 @@
       "revelationEn": "Diamond Necklace",
       "threshold": "",
       "altText": "行裝備選 比銀河更早的光 / 天生銀湯匙。",
-      "conflictNote": "有攻略推《再見，騎士時代》+《天生銀湯匙》；快速配裝／一覽表係《鑽石項鍊》+《侍從的準則》，暫以後者為準。",
+      "conflictNote": "啟示分歧：《鑽石項鍊》多數派首選，《再見，騎士時代》另一派首選；天生銀湯匙行裝派偏舊。",
       "affixNote": "護盾跟防禦掛鈎，防禦% 排先。",
-      "affixStandins": "破勢傷害、生命%",
+      "affixStandins": "生命%、攻擊力%",
       "affixPriority": [
         "防禦%",
         "全技能等級",
         "絕技準備效率",
-        "攻擊力%"
+        "戰技等級"
       ],
       "affixDetail": [
         {
           "name": "防禦%",
           "value": "+6.8% → 滿 +34%",
-          "why": "護盾跟防禦掛鈎，生存排第一"
+          "why": "護盾跟防禦掛鈎"
         },
         {
           "name": "全技能等級",
           "value": "+1 → 滿 +3",
-          "why": "實測傷害第一位，技能全升"
+          "why": "全技能一齊升"
         },
         {
           "name": "絕技準備效率",
           "value": "+10.2% → 滿 +51%",
-          "why": "絕技回轉"
+          "why": "支援充能"
         },
         {
-          "name": "攻擊力%",
-          "value": "+6.8% → 滿 +34%",
-          "why": "實測第三位；想打傷害可換破勢傷害"
+          "name": "戰技等級",
+          "value": "+1 → 滿 +3",
+          "why": "護盾跟戰技等級掛鈎，取代攻擊力%"
         }
       ],
       "isPinned": false
@@ -926,7 +926,7 @@
       "revelationZh": "亡者歸途",
       "revelationEn": "Return From the Underworld",
       "threshold": "",
-      "altText": "行裝備選 天生銀湯匙 / 比銀河更早的光。",
+      "altText": "行裝備選天生銀湯匙（隊友未穿時通用派首選）/ 比銀河更早的光。",
       "conflictNote": "",
       "affixNote": "治療跟生命上限掛鈎，生命% 排先。",
       "affixStandins": "暴擊率、破勢傷害",
@@ -1046,7 +1046,7 @@
     }
   ],
   "changes": [],
-  "lastChecked": "2027-01-01T16:46:20.654Z",
+  "lastChecked": "2027-01-02T01:10:00.000Z",
   "pickupSchedule": [
     {
       "slug": "cinderella",
@@ -1054,12 +1054,12 @@
       "nameEn": "Cinderella",
       "bg": "assets/bg-cinderella.webp",
       "hero": "assets/bg-cinderella-hero.webp",
+      "heroJpg": "assets/bg-cinderella-hero.jpg",
+      "stand": "assets/stand-cinderella.webp",
+      "standJpg": "assets/stand-cinderella.jpg",
       "starts": "2026-12-14T00:00:00+08:00",
       "ends": "2027-01-04T11:59:00+08:00",
-      "label": "限時劇目 UP 中",
-      "stand": "assets/stand-cinderella.webp",
-      "heroJpg": "assets/bg-cinderella-hero.jpg",
-      "standJpg": "assets/stand-cinderella.jpg"
+      "label": "限時劇目 UP 中"
     },
     {
       "slug": "red-rose",
@@ -1067,12 +1067,12 @@
       "nameEn": "Red Rose",
       "bg": "assets/bg-red-rose.webp",
       "hero": "assets/bg-red-rose-hero.webp",
+      "heroJpg": "assets/bg-red-rose-hero.jpg",
+      "stand": "assets/stand-red-rose.webp",
+      "standJpg": "assets/stand-red-rose.jpg",
       "starts": "2027-01-04T12:00:00+08:00",
       "ends": null,
-      "label": "限時劇目 UP 中",
-      "stand": "assets/stand-red-rose.webp",
-      "heroJpg": "assets/bg-red-rose-hero.jpg",
-      "standJpg": "assets/stand-red-rose.jpg"
+      "label": "限時劇目 UP 中"
     }
   ],
   "pickup": {
@@ -1081,11 +1081,11 @@
     "nameEn": "Cinderella",
     "bg": "assets/bg-cinderella.webp",
     "hero": "assets/bg-cinderella-hero.webp",
+    "heroJpg": "assets/bg-cinderella-hero.jpg",
+    "stand": "assets/stand-cinderella.webp",
+    "standJpg": "assets/stand-cinderella.jpg",
     "starts": "2026-12-14T00:00:00+08:00",
     "ends": "2027-01-04T11:59:00+08:00",
-    "label": "限時劇目 UP 中",
-    "stand": "assets/stand-cinderella.webp",
-    "heroJpg": "assets/bg-cinderella-hero.jpg",
-    "standJpg": "assets/stand-cinderella.jpg"
+    "label": "限時劇目 UP 中"
   }
 }
